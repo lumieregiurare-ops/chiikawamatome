@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-11-30T22:00:23.248Z",
+  "updatedAt": "2026-11-30T22:30:21.170Z",
   "site": {
     "title": "ちいかわ速報",
     "tagline": "ちいかわのグッズ・コラボ・イベント・アニメのニュースを集めています。",
     "url": "https://chiikawamatome.gamelab.website/",
     "contactUrl": ""
   },
-  "total": 98,
-  "todayCount": 5,
+  "total": 99,
+  "todayCount": 8,
   "categories": [
     {
       "id": "goods",
       "label": "グッズ",
-      "count": 31
+      "count": 32
     },
     {
       "id": "kuji",
       "label": "くじ・プライズ",
-      "count": 7
+      "count": 8
     },
     {
       "id": "collab",
@@ -37,7 +37,7 @@
     {
       "id": "book",
       "label": "漫画・本",
-      "count": 1
+      "count": 2
     },
     {
       "id": "game",
@@ -47,14 +47,14 @@
     {
       "id": "other",
       "label": "そのほか",
-      "count": 28
+      "count": 29
     }
   ],
   "series": [
     {
       "id": "hachiware",
       "label": "ハチワレ",
-      "count": 15
+      "count": 16
     },
     {
       "id": "usagi",
@@ -64,7 +64,7 @@
     {
       "id": "momonga",
       "label": "モモンガ",
-      "count": 1
+      "count": 2
     },
     {
       "id": "kurimanju",
@@ -90,26 +90,26 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 19
-    },
-    {
-      "name": "山陽新聞",
       "count": 17
     },
     {
-      "name": "電撃オンライン",
-      "count": 7
+      "name": "山陽新聞",
+      "count": 13
     },
     {
       "name": "インサイド",
       "count": 5
     },
     {
-      "name": "オリコンニュース",
+      "name": "ｄメニューニュース",
+      "count": 5
+    },
+    {
+      "name": "電撃オンライン",
       "count": 4
     },
     {
-      "name": "ｄメニューニュース",
+      "name": "ファッションプレス",
       "count": 4
     },
     {
@@ -117,8 +117,16 @@
       "count": 3
     },
     {
-      "name": "ファッションプレス",
+      "name": "オリコンニュース",
       "count": 3
+    },
+    {
+      "name": "にじめん",
+      "count": 3
+    },
+    {
+      "name": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
+      "count": 2
     },
     {
       "name": "コラボカフェ",
@@ -129,11 +137,11 @@
       "count": 2
     },
     {
-      "name": "にじめん",
+      "name": "banger.jp",
       "count": 2
     },
     {
-      "name": "banger.jp",
+      "name": "アニメ！アニメ！",
       "count": 2
     },
     {
@@ -145,11 +153,19 @@
       "count": 2
     },
     {
-      "name": "ニコニコニュース",
+      "name": "めざましmedia",
+      "count": 1
+    },
+    {
+      "name": "All About ニュース",
       "count": 1
     },
     {
       "name": "Howl.Link",
+      "count": 1
+    },
+    {
+      "name": "TRILL",
       "count": 1
     },
     {
@@ -162,6 +178,10 @@
     },
     {
       "name": "マイナビ子育て",
+      "count": 1
+    },
+    {
+      "name": "Dellows News",
       "count": 1
     },
     {
@@ -181,15 +201,11 @@
       "count": 1
     },
     {
-      "name": "Excite エキサイト",
-      "count": 1
-    },
-    {
       "name": "ハフポスト",
       "count": 1
     },
     {
-      "name": "アニメ！アニメ！",
+      "name": "│BABYDOT（ベイビードット）",
       "count": 1
     },
     {
@@ -201,7 +217,7 @@
       "count": 1
     },
     {
-      "name": "lasisa.net",
+      "name": "LASISA",
       "count": 1
     },
     {
@@ -209,11 +225,15 @@
       "count": 1
     },
     {
+      "name": "日経クロストレンド",
+      "count": 1
+    },
+    {
       "name": "えんウチ",
       "count": 1
     },
     {
-      "name": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
+      "name": "コンビニ チェッカー",
       "count": 1
     },
     {
@@ -221,7 +241,7 @@
       "count": 1
     },
     {
-      "name": "女性自身",
+      "name": "千葉テレビ放送",
       "count": 1
     },
     {
@@ -229,15 +249,19 @@
       "count": 1
     },
     {
-      "name": "超！アニメディア",
-      "count": 1
-    },
-    {
       "name": "マグミクス",
       "count": 1
     },
     {
+      "name": "ニコニコニュース",
+      "count": 1
+    },
+    {
       "name": "クランクイン！",
+      "count": 1
+    },
+    {
+      "name": "産経ニュース",
       "count": 1
     }
   ],
@@ -249,26 +273,19 @@
       "url": "https://www.inside-games.jp/article/2026/11/30/191800.html",
       "image": "https://www.inside-games.jp/imgs/rss/1813989.jpg",
       "leadSource": "インサイド",
-      "publishedAt": "2026-11-30T18:34:26.000Z",
-      "sourceCount": 7,
-      "articleCount": 8,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "sourceCount": 6,
+      "articleCount": 7,
       "categories": [
         "collab",
         "event"
       ],
       "keywords": [
-        "ベーカリー",
         "mini",
-        "オープン"
+        "ベーカリー",
+        "大丸東京店"
       ],
       "articles": [
-        {
-          "title": "“東京駅直結”の「ちいかわベーカリー」がオープン 人気のパン3種がセットになって登場",
-          "url": "https://www.sanyonews.jp/article/2028242",
-          "source": "山陽新聞",
-          "publishedAt": "2026-11-30T18:34:26.000Z",
-          "isPR": false
-        },
         {
           "title": "「ちいかわベーカリー mini」が大丸東京店にオープン！ 人気のお顔パン3種が入った限定セットも販売（グルメ Watch）",
           "url": "https://news.yahoo.co.jp/articles/f193f2169424bfee3f1c76ed2ff7793e92296500",
@@ -349,64 +366,21 @@
         },
         {
           "title": "【セブン】今日から\"ちいかわコラボ\"順次開始！「捕まっちゃった！ハチワレ」のトルティーヤに「待ってました」の声",
-          "url": "https://lasisa.net/photo/172812",
-          "source": "lasisa.net",
-          "publishedAt": "2026-11-29T22:04:11.000Z",
+          "url": "https://lasisa.net/post/172812",
+          "source": "LASISA",
+          "publishedAt": "2026-11-29T22:02:37.000Z",
           "isPR": false
         }
       ]
     },
     {
-      "id": "35954f0c3790",
-      "title": "映画ちいかわ 人魚の島のひみつ＞興収192億円 1315万人動員 動員ランキングは前週から3ランクアップ (MANTANWEB)",
+      "id": "771d2921db6b",
+      "title": "【報知映画賞】作品賞・アニメ部門は「映画ちいかわ 人魚の島のひみつ」考察呼ぶストーリーが社会現象に 興収１９２億円超",
       "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/471c426e9248aa7c32241fb052dc4ac30b7e68b3/images/000",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26nctiPn7iOd-x7KH5X2GHzQi6x7yLHQdVe7ZEq2o9BuZ5cwb4HyrF8sI4gUqibQ6va8G7ybmLW2jmc399DMLzyjIu8-i5QuaxPtNCyFcH6Rq7BQeoXCvP8y4OKM_ZFZplw==",
-      "leadSource": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30T07:25:00.000Z",
-      "sourceCount": 3,
-      "articleCount": 4,
-      "categories": [
-        "anime",
-        "book"
-      ],
-      "keywords": [
-        "映画",
-        "人魚",
-        "興収"
-      ],
-      "articles": [
-        {
-          "title": "映画ちいかわ 人魚の島のひみつ：興収192億円 1315万人動員 動員ランキングは前週から3ランクアップ",
-          "url": "https://mantan-web.jp/article/20261130dog00m200048000a.html",
-          "source": "Mantan Web",
-          "publishedAt": "2026-11-30T07:24:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『映画ちいかわ 人魚の島のひみつ』の配信はいつ？｜興収187億円の大ヒット作、配信を待つ間にU-NEXTでアニメ全話と原作“セイレーン編”を一気見【11月30日掲載】 | BANGER!!!（バンガー） 映画愛、爆発!!! あなたが観たい…",
-          "url": "https://www.banger.jp/news/194049/",
-          "source": "banger.jp",
-          "publishedAt": "2026-11-30T03:22:27.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ちいかわ』最新9巻のパラレルワールド編をアニメと読み比べ｜U-NEXTならアニメ見放題と原作漫画のポイント購入が1つのアプリで、31日間無料体験から【11月29日掲載】 | BANGER!!!（バンガー） 映画愛、爆発!!! あなたが観…",
-          "url": "https://www.banger.jp/news/193974/",
-          "source": "banger.jp",
-          "publishedAt": "2026-11-29T03:25:19.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "6fdabaf9ed47",
-      "title": "松村北斗・広瀬すず・浜辺美波ら「第51回報知映画賞」各賞発表 作品賞・アニメ部門は「映画ちいかわ」",
-      "summary": "",
-      "url": "https://news.nicovideo.jp/watch/nw20051342",
-      "image": "https://press.moviewalker.jp/api/resizeimage/content/main/mv91749_22268731d763eeb9e3ee9386d81b03875a4626.jpg?w=1200",
-      "leadSource": "ニコニコニュース",
-      "publishedAt": "2026-11-30T20:06:06.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pUmRGVGxSMl9jTmFpejFOM1lPV1h1M0tuQi1WUkk1RlNUUm53QUk3OHVaRmJXUUl2RXUw?oc=5",
+      "image": "https://storage.mantan-web.jp/w=1140,h=641,f=webp:auto/images/2026/11/30/20261130dog00m200048000a/001.jpg",
+      "leadSource": "Howl.Link",
+      "publishedAt": "2026-11-30T20:00:00.000Z",
       "sourceCount": 3,
       "articleCount": 3,
       "categories": [
@@ -414,15 +388,15 @@
       ],
       "keywords": [
         "映画",
-        "アニメ",
-        "作品賞"
+        "人魚",
+        "アニメ"
       ],
       "articles": [
         {
-          "title": "【報知映画賞】作品賞・アニメ部門は「映画ちいかわ 人魚の島のひみつ」考察呼ぶストーリーが社会現象に 興収１９２億円超",
-          "url": "https://t.co/kCvYFKW99h",
-          "source": "Howl.Link",
-          "publishedAt": "2026-11-30T20:00:00.000Z",
+          "title": "【写真・画像】アニメ「映画ちいかわ 人魚の島のひみつ」のビジュアル（C）ナガノ／2026「映画ちいかわ」製作委員会",
+          "url": "https://mantan-web.jp/article/20261130dog00m200048000a/photopage/001.html",
+          "source": "Mantan Web",
+          "publishedAt": "2026-11-30T07:24:00.000Z",
           "isPR": false
         },
         {
@@ -435,30 +409,64 @@
       ]
     },
     {
-      "id": "aa6c5e3b513d",
-      "title": "ちいかわ＆ハチワレの「ぬーどるストッパーフィギュア」が全国のアミューズメント施設で展開！ どんぶりを抱えたふたりの表情にキュン♪",
-      "summary": "『ちいかわ』を題材としたプライズ（クレーンゲーム景品）が、フリューのオリジナルブランド「ぬーどるストッパーフィギュア（以下、ぬースト）」より、2026年11月から全国のアミューズメント施設にて順次展開される。",
-      "url": "https://animeanime.jp/article/2026/11/30/105206.html",
-      "image": "https://animeanime.jp/imgs/rss/960818.jpg",
-      "leadSource": "アニメ！アニメ！",
+      "id": "fce4d017c788",
+      "title": "『ちいかわ』フラッシュ撮影で絵が変わる広告が12月6日まで新宿に掲出中！",
+      "summary": "",
+      "url": "https://dengekionline.com/article/202611/95642",
+      "image": "https://cimg.kgl-systems.io/camion/files/95642/ogp_Dikw.jpg?x=1280",
+      "leadSource": "電撃オンライン",
+      "publishedAt": "2026-11-30T12:30:00.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "フラッシュ",
+        "広告",
+        "新宿"
+      ],
+      "articles": [
+        {
+          "title": "ちいかわたちを撮影すると…？フラッシュ広告が新宿駅にも本日より登場",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01dkVyNndDaF9xQlVOM3A3MjRBVnRsZ0U5WFd6cHE1cjVDZEl6dVR0cGhIazNJa0JfNUYyQlVLSkMwS3lrXzhIemk1dDU?oc=5",
+          "source": "ナタリー",
+          "publishedAt": "2026-11-30T10:50:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ちいかわのフラッシュ広告、東京メトロ新宿駅に掲出へ",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTekRMTFlfb2FSdWlaMy01VzhCcmVKZEoweG9ONVBwbTFxYVBQN0VJTWtlV0FxR0lWZTdpb3BkNkloUE5rVDJZ?oc=5",
+          "source": "Dellows News",
+          "publishedAt": "2026-11-30T10:13:25.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "d58b9e80f02c",
+      "title": "赤ハチワレ「ほめられリボン」に魔の手で「やめてッ！！」 食べようとするまさかの展開に読者衝撃（リアルサウンド）",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/eaae265b4c7b2cd2c35c9c1d7b8272a8af8e0247",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010034-realsound-000-1-view.jpg?exp=10800",
+      "leadSource": "Yahoo!ニュース",
       "publishedAt": "2026-11-30T08:50:05.000Z",
       "sourceCount": 3,
       "articleCount": 3,
       "categories": [
-        "other",
-        "kuji"
+        "other"
       ],
       "keywords": [
         "ハチワレ",
-        "展開",
-        "リボン"
+        "リボン",
+        "展開"
       ],
       "articles": [
         {
-          "title": "赤ハチワレ「ほめられリボン」に魔の手で「やめてッ！！」 食べようとするまさかの展開に読者衝撃（リアルサウンド）",
-          "url": "https://news.yahoo.co.jp/articles/eaae265b4c7b2cd2c35c9c1d7b8272a8af8e0247",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-11-30T08:50:05.000Z",
+          "title": "【画像】ちいかわ最新話 赤ハチワレがほめられリボンを食べようと",
+          "url": "https://news.livedoor.com/article/image_detail/32939502/?img_id",
+          "source": "ライブドアニュース",
+          "publishedAt": "2026-11-30T08:02:44.000Z",
           "isPR": false
         },
         {
@@ -466,6 +474,42 @@
           "url": "https://togetter.com/li/2776545?page",
           "source": "Togetter",
           "publishedAt": "2026-11-29T13:46:24.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "aa6c5e3b513d",
+      "title": "ちいかわ＆ハチワレの「ぬーどるストッパーフィギュア」が全国のアミューズメント施設で展開！ どんぶりを抱えたふたりの表情にキュン♪",
+      "summary": "『ちいかわ』を題材としたプライズ（クレーンゲーム景品）が、フリューのオリジナルブランド「ぬーどるストッパーフィギュア（以下、ぬースト）」より、2026年11月から全国のアミューズメント施設にて順次展開される。",
+      "url": "https://animeanime.jp/article/2026/11/30/105206.html",
+      "image": "https://animeanime.jp/imgs/rss/960818.jpg",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-11-30T04:37:00.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "goods",
+        "kuji"
+      ],
+      "keywords": [
+        "シーサー",
+        "big",
+        "プライズ"
+      ],
+      "articles": [
+        {
+          "title": "「ちいかわ」シーサーが約45cmの超BIGぬいぐるみに！パレード プライズ12月の新作",
+          "url": "https://nijimen.kusuguru.co.jp/topics/671696",
+          "source": "にじめん",
+          "publishedAt": "2026-11-30T04:37:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "デカい！「ちいかわ」シーサーが超BIGぬいぐるみになって登場―プライズで12月より展開",
+          "url": "https://www.inside-games.jp/article/2026/11/30/191794.html",
+          "source": "インサイド",
+          "publishedAt": "2026-11-30T04:15:03.000Z",
           "isPR": false
         }
       ]
@@ -507,29 +551,80 @@
       ]
     },
     {
-      "id": "fce4d017c788",
-      "title": "『ちいかわ』フラッシュ撮影で絵が変わる広告が12月6日まで新宿に掲出中！",
+      "id": "ab8e9f235728",
+      "title": "全国初出店！「ルクア サウス」にOPEN！「ちいかわパーク」の世界観を体感「ちいかわパークストア」",
       "summary": "",
-      "url": "https://dengekionline.com/article/202611/95642",
-      "image": "https://cimg.kgl-systems.io/camion/files/95642/ogp_Dikw.jpg?x=1280",
-      "leadSource": "電撃オンライン",
-      "publishedAt": "2026-11-30T12:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVlNxeWw1aktueEt6Mkg5Sks1RHV4MC1SS2Y0NUliMVVBNEZDY2NCak5TbnBfc19RcENiMkdtcHpkQzV1STREZEhOSng1bnplQkJFcmxtLThnc1Zya0FhR0cxUC1UNlRzOWwxQkhoc081cDlBTDJJMWdDUzTSAXxBVV95cUxPSVZTcXlsNWpLbnhLejJIOUpLNUR1eDAtUktmNDVJYjFVQTRGQ2NjQmpOU25wX3NfUXBDYjJHbXB6ZEM1dUk0RGRITkp4NW56ZUJCRXJsbS04Z3NWcmtBYUdHMVAtVDZUczlsMUJIaHNPNXA5QUwySTFnQ1M0?oc=5",
+      "image": "https://www.fashion-press.net/img/news/149233/top.jpg?1785305162",
+      "leadSource": "ｄメニューニュース",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
       "sourceCount": 2,
-      "articleCount": 2,
+      "articleCount": 4,
       "categories": [
-        "other"
+        "event",
+        "goods"
       ],
       "keywords": [
-        "フラッシュ",
-        "撮影",
-        "広告"
+        "ルクア",
+        "サウス",
+        "パーク"
       ],
       "articles": [
         {
-          "title": "ちいかわたちを撮影すると…？フラッシュ広告が新宿駅にも本日より登場",
-          "url": "https://natalie.mu/chara/news/700415",
-          "source": "ナタリー",
-          "publishedAt": "2026-11-30T10:50:00.000Z",
+          "title": "ルクア大阪の新館「ルクア サウス」国内最大級キャラクターゾーン誕生へ、ちいかわパークストア初出店",
+          "url": "https://www.fashion-press.net/news/149233",
+          "source": "ファッションプレス",
+          "publishedAt": "2026-11-30T03:23:01.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「ナガノマーケット」がルクア大阪に新店、“きらめく瞳×もこもこ姿”のくまぬいぐるみ全8色など",
+          "url": "https://www.fashion-press.net/news/153160",
+          "source": "ファッションプレス",
+          "publishedAt": "2026-11-30T02:56:58.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「ちいかわパークストア」大阪・ルクア サウスに、物語の世界観を楽しめるフォトスポット＆豊富なグッズ",
+          "url": "https://www.fashion-press.net/news/152360",
+          "source": "ファッションプレス",
+          "publishedAt": "2026-11-29T15:52:24.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "35954f0c3790",
+      "title": "映画ちいかわ 人魚の島のひみつ＞興収192億円 1315万人動員 動員ランキングは前週から3ランクアップ (MANTANWEB)",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/471c426e9248aa7c32241fb052dc4ac30b7e68b3/images/000",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26nctiPn7iOd-x7KH5X2GHzQi6x7yLHQdVe7ZEq2o9BuZ5cwb4HyrF8sI4gUqibQ6va8G7ybmLW2jmc399DMLzyjIu8-i5QuaxPtNCyFcH6Rq7BQeoXCvP8y4OKM_ZFZplw==",
+      "leadSource": "Yahoo!ニュース",
+      "publishedAt": "2026-11-30T07:25:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "categories": [
+        "anime",
+        "book"
+      ],
+      "keywords": [
+        "映画",
+        "人魚",
+        "興収"
+      ],
+      "articles": [
+        {
+          "title": "『映画ちいかわ 人魚の島のひみつ』の配信はいつ？｜興収187億円の大ヒット作、配信を待つ間にU-NEXTでアニメ全話と原作“セイレーン編”を一気見【11月30日掲載】 | BANGER!!!（バンガー） 映画愛、爆発!!! あなたが観たい…",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HejBqSmtkX3RBWUZSZEtrM2RvQlJwNlFTQzRCR3I4THFLaHF1eFlaczFZZHFhTTQ3dmVXZlJ2Q0sxQ2JUY2VmWFNR?oc=5",
+          "source": "banger.jp",
+          "publishedAt": "2026-11-30T03:22:27.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『ちいかわ』最新9巻のパラレルワールド編をアニメと読み比べ｜U-NEXTならアニメ見放題と原作漫画のポイント購入が1つのアプリで、31日間無料体験から【11月29日掲載】 | BANGER!!!（バンガー） 映画愛、爆発!!! あなたが観…",
+          "url": "https://www.banger.jp/news/193974/",
+          "source": "banger.jp",
+          "publishedAt": "2026-11-29T03:25:19.000Z",
           "isPR": false
         }
       ]
@@ -558,64 +653,6 @@
           "url": "https://www.oricon.co.jp/news/2496264/photo/2/",
           "source": "オリコンニュース",
           "publishedAt": "2026-11-30T07:07:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "ab8e9f235728",
-      "title": "全国初出店！「ルクア サウス」にOPEN！「ちいかわパーク」の世界観を体感「ちいかわパークストア」",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVlNxeWw1aktueEt6Mkg5Sks1RHV4MC1SS2Y0NUliMVVBNEZDY2NCak5TbnBfc19RcENiMkdtcHpkQzV1STREZEhOSng1bnplQkJFcmxtLThnc1Zya0FhR0cxUC1UNlRzOWwxQkhoc081cDlBTDJJMWdDUzTSAXxBVV95cUxPSVZTcXlsNWpLbnhLejJIOUpLNUR1eDAtUktmNDVJYjFVQTRGQ2NjQmpOU25wX3NfUXBDYjJHbXB6ZEM1dUk0RGRITkp4NW56ZUJCRXJsbS04Z3NWcmtBYUdHMVAtVDZUczlsMUJIaHNPNXA5QUwySTFnQ1M0?oc=5",
-      "image": "https://www.fashion-press.net/img/news/152360/top.jpg?1792725898",
-      "leadSource": "ｄメニューニュース",
-      "publishedAt": "2026-11-30T06:00:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "event",
-        "goods"
-      ],
-      "keywords": [
-        "ルクア",
-        "サウス",
-        "パーク"
-      ],
-      "articles": [
-        {
-          "title": "「ちいかわパークストア」大阪・ルクア サウスに、物語の世界観を楽しめるフォトスポット＆豊富なグッズ",
-          "url": "https://www.fashion-press.net/news/152360",
-          "source": "ファッションプレス",
-          "publishedAt": "2026-11-29T15:52:24.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "f2278c7ace21",
-      "title": "「ちいかわ」シーサーが約45cmの超BIGぬいぐるみに！パレード プライズ12月の新作",
-      "summary": "",
-      "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000671696/",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1813954.jpg",
-      "leadSource": "Excite エキサイト",
-      "publishedAt": "2026-11-30T04:37:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "goods",
-        "kuji"
-      ],
-      "keywords": [
-        "シーサー",
-        "big",
-        "プライズ"
-      ],
-      "articles": [
-        {
-          "title": "デカい！「ちいかわ」シーサーが超BIGぬいぐるみになって登場―プライズで12月より展開",
-          "url": "https://www.inside-games.jp/article/2026/11/30/191794.html",
-          "source": "インサイド",
-          "publishedAt": "2026-11-30T04:15:03.000Z",
           "isPR": false
         }
       ]
@@ -653,7 +690,7 @@
       "title": "ちいかわベーカリーが名古屋に初登場！期間限定ショップで特典ステッカーも",
       "summary": "",
       "url": "https://natalie.mu/chara/news/700081",
-      "image": "https://cho-animedia.jp/imgs/ogp_f/1428820.jpg",
+      "image": "https://animeanime.jp/imgs/ogp_f/960220.jpg",
       "leadSource": "ナタリー",
       "publishedAt": "2026-11-30T01:30:00.000Z",
       "sourceCount": 2,
@@ -669,45 +706,84 @@
       "articles": [
         {
           "title": "「ちいかわベーカリー」が名古屋にやってくる！あずきを使った店舗限定パンやオリジナルグッズも♪",
-          "url": "https://cho-animedia.jp/article/2026/11/28/64976.html",
-          "source": "超！アニメディア",
-          "publishedAt": "2026-11-28T03:37:10.000Z",
+          "url": "https://animeanime.jp/article/2026/11/28/105156.html",
+          "source": "アニメ！アニメ！",
+          "publishedAt": "2026-11-28T03:15:03.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-11-30T21:30:20.857Z",
-    "previousCount": 92,
-    "newCount": 8
+    "previousAt": "2026-11-30T22:00:23.248Z",
+    "previousCount": 98,
+    "newCount": 14
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-30T22:30:23.248Z",
+  "nextUpdateAt": "2026-11-30T23:00:21.170Z",
   "items": [
     {
-      "id": "6fdabaf9ed47",
-      "title": "松村北斗・広瀬すず・浜辺美波ら「第51回報知映画賞」各賞発表 作品賞・アニメ部門は「映画ちいかわ」",
-      "url": "https://news.nicovideo.jp/watch/nw20051342",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
+      "id": "1b384892f7fe",
+      "title": "冬休みは親子で『ちいかわ』を｜U-NEXTなら1契約で家族4人まで別アカウント、アニメ見放題と原作漫画、子ども向け作品もそろう【12月1日掲載】",
+      "url": "https://www.banger.jp/news/194088/",
+      "host": "banger.jp",
+      "source": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
       "summary": "",
-      "publishedAt": "2026-11-30T20:06:06.000Z",
-      "image": "",
+      "publishedAt": "2026-11-30T22:03:45.000Z",
+      "image": "https://www.banger.jp/wp-content/uploads/2026/08/chiikawa_UNEXT.jpg",
       "categories": [
-        "anime"
+        "anime",
+        "book"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "6b83dea3c8f2",
+      "title": "12月1日(火)の「ちいかわ占い」",
+      "url": "https://mezamashi.media/articles/-/377666",
+      "host": "mezamashi.media",
+      "source": "めざましmedia",
+      "summary": "",
+      "publishedAt": "2026-11-30T22:00:00.000Z",
+      "image": "https://mezamashi.ismcdn.jp/mwimgs/d/7/1200xm/img_d7acc7d854adb04f8ca06c8fb31d9ab8180247.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "4c7cd1c1a369",
+      "title": "最も好きな「ちいかわ常設スポット」ランキング！ 堂々1位は「ちいかわパーク」、では2位は？",
+      "url": "https://news.allabout.co.jp/articles/o/131978/",
+      "host": "news.allabout.co.jp",
+      "source": "All About ニュース",
+      "summary": "",
+      "publishedAt": "2026-11-30T22:00:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "771d2921db6b",
       "title": "【報知映画賞】作品賞・アニメ部門は「映画ちいかわ 人魚の島のひみつ」考察呼ぶストーリーが社会現象に 興収１９２億円超",
-      "url": "https://t.co/kCvYFKW99h",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pUmRGVGxSMl9jTmFpejFOM1lPV1h1M0tuQi1WUkk1RlNUUm53QUk3OHVaRmJXUUl2RXUw?oc=5",
       "host": "t.co",
       "source": "Howl.Link",
       "summary": "",
@@ -719,7 +795,7 @@
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -743,17 +819,16 @@
       "isNew": false
     },
     {
-      "id": "91e8425cbd5e",
-      "title": "“東京駅直結”の「ちいかわベーカリー」がオープン 人気のパン3種がセットになって登場",
-      "url": "https://www.sanyonews.jp/article/2028242",
+      "id": "0f88ba17b396",
+      "title": "ちいかわ「エニマイくじ」 “シュールすぎる”加湿器にネットざわつく「結構ツボ」「悪夢見そう」「ちいちゃん泣いてるじゃん」",
+      "url": "https://www.sanyonews.jp/article/2028816?kw",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-11-30T18:34:26.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/3/a/4/63a4641f8a7899bea60076827431ab3d_1.jpg",
+      "publishedAt": "2026-11-30T18:34:06.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/f/b/8/e/fb8ee2253112492b374049ece0669f27_1.jpg",
       "categories": [
-        "collab",
-        "event"
+        "kuji"
       ],
       "series": [],
       "isOfficial": false,
@@ -761,6 +836,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b79407a28661",
+      "title": "ちいかわクリスマスマーケット、初日数時間で品切れ…主催者の“対応”に「嬉しい」「納得がいかない」",
+      "url": "https://trilltrill.jp/articles/5191824",
+      "host": "trilltrill.jp",
+      "source": "TRILL",
+      "summary": "",
+      "publishedAt": "2026-11-30T16:05:00.000Z",
+      "image": "https://media.trilltrill.jp/articles/5191824/cover-image.db1643dfb326987ee52c59b282fa1c68?w=1200",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "204cff160946",
@@ -841,7 +935,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c53d336c6ca2",
@@ -879,7 +973,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "254a63089952",
@@ -899,7 +993,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bb502ac57c14",
@@ -926,7 +1020,7 @@
     {
       "id": "b53680dc0a3f",
       "title": "ちいかわたちを撮影すると…？フラッシュ広告が新宿駅にも本日より登場",
-      "url": "https://natalie.mu/chara/news/700415",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01dkVyNndDaF9xQlVOM3A3MjRBVnRsZ0U5WFd6cHE1cjVDZEl6dVR0cGhIazNJa0JfNUYyQlVLSkMwS3lrXzhIemk1dDU?oc=5",
       "host": "natalie.mu",
       "source": "ナタリー",
       "summary": "",
@@ -938,26 +1032,26 @@
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
-      "id": "2d7ae7aa70dc",
-      "title": "東京駅一番街がちいかわクリニック仕様に！1000円以上で貰えるオリジナルステッカー＆限定ラッピング徹底紹介",
-      "url": "https://news.livedoor.com/article/detail/32941082/",
-      "host": "news.livedoor.com",
-      "source": "ライブドアニュース",
+      "id": "711140ef45aa",
+      "title": "ちいかわのフラッシュ広告、東京メトロ新宿駅に掲出へ",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTekRMTFlfb2FSdWlaMy01VzhCcmVKZEoweG9ONVBwbTFxYVBQN0VJTWtlV0FxR0lWZTdpb3BkNkloUE5rVDJZ?oc=5",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
       "summary": "",
-      "publishedAt": "2026-11-30T10:29:22.000Z",
-      "image": "https://image.news.livedoor.com/newsimage/stf/0/d/0df83_1845_443c8bd4_b92beb2e.jpg",
+      "publishedAt": "2026-11-30T10:13:25.000Z",
+      "image": "",
       "categories": [
         "other"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": true
     },
@@ -978,7 +1072,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d58b9e80f02c",
@@ -1037,7 +1131,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4b66ca0189c4",
@@ -1060,6 +1154,27 @@
       "isNew": false
     },
     {
+      "id": "137fd086bb92",
+      "title": "【画像】ちいかわ最新話 赤ハチワレがほめられリボンを食べようと",
+      "url": "https://news.livedoor.com/article/image_detail/32939502/?img_id",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:02:44.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/6/3/630ce_1830_2fbff160_f27a4556.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "hachiware"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "35954f0c3790",
       "title": "映画ちいかわ 人魚の島のひみつ＞興収192億円 1315万人動員 動員ランキングは前週から3ランクアップ (MANTANWEB)",
       "url": "https://news.yahoo.co.jp/articles/471c426e9248aa7c32241fb052dc4ac30b7e68b3/images/000",
@@ -1076,17 +1191,17 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "2f61fed69386",
-      "title": "映画ちいかわ 人魚の島のひみつ：興収192億円 1315万人動員 動員ランキングは前週から3ランクアップ",
-      "url": "https://mantan-web.jp/article/20261130dog00m200048000a.html",
+      "id": "c0f01cd32ece",
+      "title": "【写真・画像】アニメ「映画ちいかわ 人魚の島のひみつ」のビジュアル（C）ナガノ／2026「映画ちいかわ」製作委員会",
+      "url": "https://mantan-web.jp/article/20261130dog00m200048000a/photopage/001.html",
       "host": "mantan-web.jp",
       "source": "Mantan Web",
       "summary": "",
       "publishedAt": "2026-11-30T07:24:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/30/20261130dog00m200048000a/001.jpg",
+      "image": "https://storage.mantan-web.jp/w=1140,h=641,f=webp:auto/images/2026/11/30/20261130dog00m200048000a/001.jpg",
       "categories": [
         "anime"
       ],
@@ -1095,7 +1210,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "a8164ccbab9e",
@@ -1203,31 +1318,31 @@
     {
       "id": "67a03ddea8c5",
       "title": "「ちいかわクリスマスマーケット」限定グッズ、きらめく雪のスノードームやオーナメント風おかしケース",
-      "url": "https://www.fashion-press.net/news/152762",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95a3pRNWxleDlqTkNHTXV0TWdydEk0MzNzaUhJZHBsVGhhNzNJT0hPYlcxandBYXlVQUNiOEZwa2ROQUN5Z1c0Q1pjT19TQnUyeGVv?oc=5",
       "host": "fashion-press.net",
       "source": "ファッションプレス",
       "summary": "",
       "publishedAt": "2026-11-30T05:59:17.000Z",
-      "image": "https://www.fashion-press.net/img/news/152762/top.jpg?1793587439",
+      "image": "",
       "categories": [
         "goods"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "f2278c7ace21",
       "title": "「ちいかわ」シーサーが約45cmの超BIGぬいぐるみに！パレード プライズ12月の新作",
-      "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000671696/",
-      "host": "excite.co.jp",
-      "source": "Excite エキサイト",
+      "url": "https://nijimen.kusuguru.co.jp/topics/671696",
+      "host": "nijimen.kusuguru.co.jp",
+      "source": "にじめん",
       "summary": "",
       "publishedAt": "2026-11-30T04:37:00.000Z",
-      "image": "",
+      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/46c809c64a4645e88ddca0acbf784ebb.png",
       "categories": [
         "goods",
         "kuji"
@@ -1285,38 +1400,57 @@
     {
       "id": "a5772749c1dc",
       "title": "「ちいかわ」の便利なトートバッグ！「ちいかわクリニック」を可愛くデザイン (インサイド)",
-      "url": "https://news.yahoo.co.jp/articles/b3a0705ae1eb971bdecd4eff3582344c6f174342/images/000",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODlkb3lWbTBDeDliNFZKU3hxSzNFYmRGUHI4Zi1SMm9CWUZZbmJvZFVRaGhFbzhJU2c1VVZITUh3czVPUl8xVEpua2lCQ0c3MUIteGNFYXBUU00zTTNVQ2dEZnoxLXpEaWZ1bWxUOGpIYUVEMzZMMVB1X2ZPcXI4RkRhdHZIT1FBVG9XNmp3?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-11-30T03:25:03.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26vIPmVdKo3qDD5np9Ro2wnU4AWVx_7iXU7nSykpsW-4kYIYgFmcHT00tVym_Y9aptYpyFAPEzLCbI_MwiNer8TUQTVDrQlWzUHD0ipgf3qhw",
+      "image": "",
       "categories": [
         "other"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
+      "id": "497fc2ae7c3f",
+      "title": "ルクア大阪の新館「ルクア サウス」国内最大級キャラクターゾーン誕生へ、ちいかわパークストア初出店",
+      "url": "https://www.fashion-press.net/news/149233",
+      "host": "fashion-press.net",
+      "source": "ファッションプレス",
+      "summary": "",
+      "publishedAt": "2026-11-30T03:23:01.000Z",
+      "image": "https://www.fashion-press.net/img/news/149233/top.jpg?1785305162",
+      "categories": [
+        "event"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2c31318c1776",
       "title": "『映画ちいかわ 人魚の島のひみつ』の配信はいつ？｜興収187億円の大ヒット作、配信を待つ間にU-NEXTでアニメ全話と原作“セイレーン編”を一気見【11月30日掲載】 | BANGER!!!（バンガー） 映画愛、爆発!!! あなたが観たい…",
-      "url": "https://www.banger.jp/news/194049/",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HejBqSmtkX3RBWUZSZEtrM2RvQlJwNlFTQzRCR3I4THFLaHF1eFlaczFZZHFhTTQ3dmVXZlJ2Q0sxQ2JUY2VmWFNR?oc=5",
       "host": "banger.jp",
       "source": "banger.jp",
       "summary": "",
       "publishedAt": "2026-11-30T03:22:27.000Z",
-      "image": "https://www.banger.jp/wp-content/uploads/2026/08/chiikawa_UNEXT.jpg",
+      "image": "",
       "categories": [
         "anime"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1421,6 +1555,26 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "6f6458abc6f3",
+      "title": "おまけレベル超え…反則級の可愛さ！争奪戦確定の神景品！秒殺の予感！【セブン】12/3日～ちいかわコラボグッズが貰える！",
+      "url": "https://www.baby-babys.com/entry/seven-20261203-er21/",
+      "host": "baby-babys.com",
+      "source": "│BABYDOT（ベイビードット）",
+      "summary": "",
+      "publishedAt": "2026-11-30T02:00:28.000Z",
+      "image": "https://www.baby-babys.com/wp-content/uploads/2025/06/IMG_0763.jpg",
+      "categories": [
+        "goods",
+        "kuji"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
       "isNew": true
     },
     {
@@ -1445,19 +1599,19 @@
     {
       "id": "19a6b5da43a1",
       "title": "『ちいかわ』ナガノ氏、『らーめん再遊記』キャラ描く",
-      "url": "https://www.oricon.co.jp/news/2495866/full/",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42SWpLVTZNUl80SGhlTGNJRzRIQWctWGlnZlJRRmhTekxMU25MWFJ1N3AwNVdncm5Fc01CNVRXbWlVNUlDVnd6a1czRU5pQV93cEdtZHJ3?oc=5",
       "host": "oricon.co.jp",
       "source": "オリコンニュース",
       "summary": "",
       "publishedAt": "2026-11-30T01:00:00.000Z",
-      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495866/20261127_223724_p_o_52222387.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1565,7 +1719,7 @@
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-11-29T22:15:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-10172812-lasisa-000-30-view.jpg?exp=10800",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-10172812-lasisa-000-31-view.jpg?exp=10800",
       "categories": [
         "collab"
       ],
@@ -1579,11 +1733,11 @@
     {
       "id": "74fd467e9926",
       "title": "【セブン】今日から\"ちいかわコラボ\"順次開始！「捕まっちゃった！ハチワレ」のトルティーヤに「待ってました」の声",
-      "url": "https://lasisa.net/photo/172812",
+      "url": "https://lasisa.net/post/172812",
       "host": "lasisa.net",
-      "source": "lasisa.net",
+      "source": "LASISA",
       "summary": "",
-      "publishedAt": "2026-11-29T22:04:11.000Z",
+      "publishedAt": "2026-11-29T22:02:37.000Z",
       "image": "https://lasisa.net/wp-content/uploads/2027/11/20261130_seven_eleven_chiikawa_tortilla_00.jpg",
       "categories": [
         "collab"
@@ -1617,16 +1771,17 @@
       "isNew": false
     },
     {
-      "id": "0a887a98fa8c",
-      "title": "「ちいかわベーカリー」きょうから発売の新商品にネットざわつく「さ、3人いる!!!!!!!!!」「なかよしの人魚を…ちぎるの…？」",
-      "url": "https://www.sanyonews.jp/article/1991105?kw",
+      "id": "4e0b3c75d448",
+      "title": "しまむら、『映画ちいかわ』グッズ受注生産へ「ご好評につき」 きのう発売、購入制限など呼びかけていた",
+      "url": "https://www.sanyonews.jp/article/1986839?kw",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-11-29T18:39:36.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/8/5/7/7/8577301ce442a1891e7dac07d582d8d4_1.jpg",
+      "publishedAt": "2026-11-29T16:35:02.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/c/6/1/0/c61010ac431cc95dbe4ea8f977d9b52d_1.jpg",
       "categories": [
-        "other"
+        "goods",
+        "anime"
       ],
       "series": [],
       "isOfficial": false,
@@ -1647,26 +1802,6 @@
       "categories": [
         "goods",
         "event"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "4e0b3c75d448",
-      "title": "しまむら、『映画ちいかわ』グッズ受注生産へ「ご好評につき」 きのう発売、購入制限など呼びかけていた",
-      "url": "https://www.sanyonews.jp/article/1986839?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-11-29T15:05:06.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/c/6/1/0/c61010ac431cc95dbe4ea8f977d9b52d_1.jpg",
-      "categories": [
-        "goods",
-        "anime"
       ],
       "series": [],
       "isOfficial": false,
@@ -1743,12 +1878,12 @@
     {
       "id": "3f13b04d72fa",
       "title": "「200人以上いる」「100人待っていたよ」ちいかわとくら寿司のコラボにファン殺到、寿司皿100万枚分の当選枠が1日で終了…かわいいだけじゃない、世代も性別も超えて愛される「ちいかわ」の魅力（集英社オンライン）",
-      "url": "https://news.yahoo.co.jp/articles/3e4b81eb95a6ac8afd20f270d8ab20aae4892b26?page",
+      "url": "https://news.yahoo.co.jp/articles/3e4b81eb95a6ac8afd20f270d8ab20aae4892b26",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-11-29T08:00:37.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00259408-shueisha-000-4-view.jpg?exp=10800",
       "categories": [
         "collab"
       ],
@@ -1777,6 +1912,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b646d1d86a82",
+      "title": "大特集『ちいかわ』 “愛され軌跡”を全解剖",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01435/",
+      "host": "xtrend.nikkei.com",
+      "source": "日経クロストレンド",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:01:42.000Z",
+      "image": "https://xtrend.nikkei.com/atcl/contents/18/01435/nxr_m.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "3045876277d7",
@@ -1917,23 +2071,26 @@
       "isNew": false
     },
     {
-      "id": "73fa9259d954",
-      "title": "「ちいかわ」映画興収190億円、海外含め劇場売上220億円超――“働く小さな生き物”はなぜ日本人の財布を開かせたのか",
-      "url": "https://www.banger.jp/anime/193998/",
-      "host": "banger.jp",
-      "source": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
+      "id": "25a77d9fcb34",
+      "title": "『ちいかわ』×セブンイレブン コラボフードが2026年11月30日から順次発売、「草むしり検定合格おめでとう! 背徳ラーメン」「モモンガの包まれオムレット」など6商品が11月30日～12月2日にかけて登場。ちいかわグッズが当たるレシート応…",
+      "url": "https://convenicheck.com/newitem/newit_seven/141879/",
+      "host": "convenicheck.com",
+      "source": "コンビニ チェッカー",
       "summary": "",
-      "publishedAt": "2026-11-28T22:38:26.000Z",
-      "image": "https://www.banger.jp/wp-content/uploads/2026/08/chiikawa_ningyo.jpg",
+      "publishedAt": "2026-11-28T23:19:03.000Z",
+      "image": "https://convenicheck.com/wp-content/uploads/2026/11/seven_chiikawacpfood26121.jpg",
       "categories": [
-        "anime"
+        "goods",
+        "collab"
       ],
-      "series": [],
+      "series": [
+        "momonga"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "441c23f946ff",
@@ -2014,25 +2171,6 @@
       "isNew": false
     },
     {
-      "id": "ff155afc2b12",
-      "title": "『ちいかわ』新商品のデザインにネット衝撃「遊び心があって良い」「これで、ごはん食べたら幸せ」",
-      "url": "https://www.sanyonews.jp/article/1983577?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-11-28T18:42:55.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/4/4/9/6/4496e5a68a7943e92646476478ef95a9_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "923ec16d1f7b",
       "title": "「そしたらもう…怒るしかないよ」睨み合うハチワレと怒ワレの緊迫感は最高潮に…この物語は感情を押し殺しがちな現代人へのメッセージと受け取るヒトも",
       "url": "https://togetter.com/li/2776245",
@@ -2083,63 +2221,6 @@
       "image": "https://static.sanyonews.jp/image/article/size1/a/1/a/6/a1a6ecc3e150327e63c9a9a6f586bcb2_1.jpg",
       "categories": [
         "collab"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "46c11c7771d2",
-      "title": "「ちいかわもぐもぐ本舗 小樽店」限定グッズ公開 “シマエナガ”やレトロ衣装など北海道ならではのラインナップ満載",
-      "url": "https://www.sanyonews.jp/article/1937534?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-11-28T15:20:03.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/d/e/c/8/dec8d5d94e03b80e9bac78bda72a1a94_1.jpg",
-      "categories": [
-        "goods"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3d36ea45b4ac",
-      "title": "『ちいかわ』更新（11/27）。起きたらなんか…赤いッッ！ どういうコトッ!?",
-      "url": "https://dengekionline.com/article/images/202611/95237/942982",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
-      "summary": "",
-      "publishedAt": "2026-11-28T12:25:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/95237/a7b2e66fb25fba6ef35251204194e82e5.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "98b80ab37adb",
-      "title": "「地獄絵図すぎる」ちいかわクリスマスマーケット 大混雑→グッズ即完売→大雨でファン悲鳴…転売サイトにも出品多数で露呈する“運営の不手際”の画像・写真 1 枚目",
-      "url": "https://jisin.jp/entertainment/entertainment-news/2611439/image/1/",
-      "host": "jisin.jp",
-      "source": "女性自身",
-      "summary": "",
-      "publishedAt": "2026-11-28T12:16:26.000Z",
-      "image": "https://img.jisin.jp/uploads/2026/11/chiikawa_xmas_insta_fb.jpg",
-      "categories": [
-        "goods"
       ],
       "series": [],
       "isOfficial": false,
@@ -2210,23 +2291,23 @@
       "isNew": false
     },
     {
-      "id": "b37e60b009ca",
-      "title": "『ちいかわ』草むしり検定5級合格後のラーメン回がぬースト化！",
-      "url": "https://dengekionline.com/article/images/202611/95177/942433",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
+      "id": "aa98053110c5",
+      "title": "セブン-イレブン「ちいかわ」コラボ 背徳ラーメンや三ツ星オムライスなど作中モチーフの食べ物を発売",
+      "url": "https://www.chiba-tv.com/plus/detail/amp/2026112268738",
+      "host": "chiba-tv.com",
+      "source": "千葉テレビ放送",
       "summary": "",
-      "publishedAt": "2026-11-28T07:53:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/95177/a059b4a3404a261b712e75d32a13e2840.jpg?x=1280",
+      "publishedAt": "2026-11-28T09:06:19.000Z",
+      "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1499336068960896376/origin_1.jpg",
       "categories": [
-        "other"
+        "collab"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "baff63b17743",
@@ -2288,25 +2369,6 @@
       "isNew": false
     },
     {
-      "id": "0f88ba17b396",
-      "title": "ちいかわ「エニマイくじ」 “シュールすぎる”加湿器にネットざわつく「結構ツボ」「悪夢見そう」「ちいちゃん泣いてるじゃん」【動画あり】",
-      "url": "https://www.oricon.co.jp/news/2495904/full/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-11-28T06:05:00.000Z",
-      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495904/20261128_145706_p_o_19258614.jpg",
-      "categories": [
-        "kuji"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "23943afcdf56",
       "title": "くら寿司、炎上中の「ちいかわ」コラボの中止発表。従業員の不正行為が判明、調査表明から3日で全面終了に #エキスパートトピ",
       "url": "https://news.yahoo.co.jp/profile/expert/comments/a6c5936e-23f0-49bb-abb3-576786514e4a",
@@ -2336,26 +2398,6 @@
       "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/6a8d80fa4a2c458987390bbe3ca36f2b.jpg",
       "categories": [
         "event",
-        "collab"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "869c1626cf54",
-      "title": "「ちいかわベーカリー」が名古屋にやってくる！あずきを使った店舗限定パンやオリジナルグッズも♪",
-      "url": "https://cho-animedia.jp/article/2026/11/28/64976.html",
-      "host": "cho-animedia.jp",
-      "source": "超！アニメディア",
-      "summary": "",
-      "publishedAt": "2026-11-28T03:37:10.000Z",
-      "image": "https://cho-animedia.jp/imgs/ogp_f/1428820.jpg",
-      "categories": [
-        "goods",
         "collab"
       ],
       "series": [],
@@ -2404,16 +2446,17 @@
       "isNew": false
     },
     {
-      "id": "d2f0016c1647",
-      "title": "【ちいかわ】なんかおいしくてもちもちしたやつ（チョコ味）が12月1日よりセブン限定発売。シール付き！",
-      "url": "https://dengekionline.com/article/202611/95400",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
+      "id": "869c1626cf54",
+      "title": "「ちいかわベーカリー」が名古屋にやってくる！あずきを使った店舗限定パンやオリジナルグッズも♪",
+      "url": "https://animeanime.jp/article/2026/11/28/105156.html",
+      "host": "animeanime.jp",
+      "source": "アニメ！アニメ！",
       "summary": "",
-      "publishedAt": "2026-11-28T03:20:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/95400/ogp_KYEz.jpg?x=1280",
+      "publishedAt": "2026-11-28T03:15:03.000Z",
+      "image": "https://animeanime.jp/imgs/ogp_f/960220.jpg",
       "categories": [
-        "goods"
+        "goods",
+        "collab"
       ],
       "series": [],
       "isOfficial": false,
@@ -2425,7 +2468,7 @@
     {
       "id": "60668a7e475e",
       "title": "【GU注目】冬バージョン「ちいかわ」が可愛すぎ♡ 大人も楽しめる“推し活”ファッションアイテム3選【ちいかわコラボ第一弾】",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MLVBoZ1BBVGFqTlk5a3JYNVV3MTNtVUh4WFBndVJDQWZVeDFoX3Z5azFOamdtNXhaY3Bta2RKamlmV0pRZTBSY3VRamFZNHN4ZnVHeTdtSFdZT2Q1dUhUQ0luT1RMb2Q5Mk4wTnllNVpHbzNzdGVvSWtxS0c4QUXSAX9BVV95cUxNTC1QaGdQQVRhak5ZOWtyWDVVdzEzbVVIeFhQZ3VSQ0FmVXgxaF92eWsxTmpnbTV4WmNwbWtkSmppZldKUWUwUmN1UWphWTRzeGZ1R3k3bUhXWU9kNXVIVENJbk9UTG9kOTJOME55ZTVaR28zc3Rlb0lrcUtHOEFF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CNVhvVjdVQUVQYVJZa1BJSjl3OW00LW5VMTdzaWhpTzI5X1ZwUXNKNUhfWXFodTV2YnN4VmZsNnllMTlnUU1nc0hwdDh0M0o5TFpnZ0FVQnoxVk95dVRFTjd2dS00dHlheW9rUW5lY0FPZzZ0M2RXLU5n0gF_QVVfeXFMTUwtUGhnUEFUYWpOWTlrclg1VXcxM21VSHhYUGd1UkNBZlV4MWhfdnlrMU5qZ201eFpjcG1rZEpqaWZXSlFlMFJjdVFqYVk0c3hmdUd5N21IV1lPZDV1SFRDSW5PVExvZDkyTjBOeWU1WkdvM3N0ZW9Ja3FLRzhBRQ?oc=5",
       "host": "topics.smt.docomo.ne.jp",
       "source": "ｄメニューニュース",
       "summary": "",
@@ -2462,13 +2505,13 @@
     },
     {
       "id": "949ff7c08fce",
-      "title": "「マジ舐めすぎだけど（笑）…」 『ちいかわ』実用的なコラボ製品 まさかの仕様にファン騒然 (マグミクス)",
-      "url": "https://news.yahoo.co.jp/articles/37ee0b4978d61ac07ef9002a356a680d44877a1d/images/000",
+      "title": "「マジ舐めすぎだけど（笑）…」 『ちいかわ』実用的なコラボ製品 まさかの仕様にファン騒然（マグミクス）",
+      "url": "https://news.yahoo.co.jp/articles/37ee0b4978d61ac07ef9002a356a680d44877a1d",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-11-28T02:40:00.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26iyS0Tw2hkEfeNn3o6tYaXVnnR2gFZoWwuFmr32PtarkfZaJMpjO7Zy7UW_Mx5WXe08UB129GEK8JNw2a2YLSWKDsTd0DlkySzt33SglpY1KqORECLg3av83aPqfFwInqA==",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00387834-magmix-000-17-view.jpg?exp=10800",
       "categories": [
         "collab"
       ],
@@ -2500,25 +2543,6 @@
       "isNew": false
     },
     {
-      "id": "60056abb1d06",
-      "title": "しまむら、『ちいかわ』コラボあすから発売 Xで呼びかけ「休業の店舗」注意喚起も",
-      "url": "https://www.sanyonews.jp/article/1985468?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-11-28T02:06:11.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/2/5/e/9/25e91728fcb1ae2f4f34337fe93e14a0_1.jpg",
-      "categories": [
-        "collab"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "0b011c2949bc",
       "title": "映画『ちいかわ』OPはハチワレ歌唱の新曲「くつずれ」 島二郎役は最上嗣生、セイレーン役は鈴木みのり【予告映像解禁】",
       "url": "https://www.sanyonews.jp/article/1930708?kw",
@@ -2540,6 +2564,46 @@
       "isNew": false
     },
     {
+      "id": "67357a0c7f0c",
+      "title": "「ちいかわ」 期間限定クリスマスデザイン2026がTalking ODMに追加！ブランケットや、うさぎのライティングアクリルスタンドなど",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY2ZYbmk4WE9XYnd4Z2p4ekFOOEZzeS0zVE81cWRLc2VrY3BRYlIydkptMzdCQU1ndmJwNmNHRWZJWXY0MXNZNEhwM2FFd2VtNkhkb3NRdHY0eVNqT29jUHpJMjdob2stcjBRckxQRVNBcVltMjk5cUFLelRvWGZhOE5R0gGHAUFVX3lxTE9IM0F6SUNzSG9vbE9XX3hUM2JKMXFFd3ptcmVYYmJMbVVtNUY1SjdDZ2xzclFOSEhfVDFKZVlsQkFPS0xNaWRwVWZuQ2NTV0NVYzljZXNTbjlpS0N2Ql9QNHlaVThWOUprelEzOHhHVzY3UEpoZGpiTmtpWkU1S1ZOUWRtVEhJZw?oc=5",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-11-28T00:16:20.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "usagi"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "28caa9316627",
+      "title": "ちいかわクリスマスマーケットでグッズ即完売、運営が受注販売と返金を実施へ",
+      "url": "https://news.nicovideo.jp/watch/nw20042233?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-11-27T23:24:07.000Z",
+      "image": "",
+      "categories": [
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "1e311499e952",
       "title": "（写真）ちいかわ×ジェイソン・モモアがかわいすぎ！ 浅草寺＆ラーメン…日本満喫ショット続々",
       "url": "https://www.crank-in.net/gallery/news/190770/1",
@@ -2559,9 +2623,29 @@
       "isNew": false
     },
     {
+      "id": "215a6ffec098",
+      "title": "「ちいかわ」イベント“グッズ”騒動、パンサー・向井慧が言及 「台湾まで行っても買えない」すさまじい人気を説明",
+      "url": "https://www.sankei.com/article/20261128-77CDKB4RTFONHMBFCC7LEMZPUU/?outputType",
+      "host": "sankei.com",
+      "source": "産経ニュース",
+      "summary": "",
+      "publishedAt": "2026-11-27T23:01:07.000Z",
+      "image": "https://www.sankei.com/resizer/v2/ZPMERPOPGRN2XME2REBGRXHVKM.jpg?auth=8e8647fb9156f278f52179fa5628c4ed4c974b92076d3b91cd49dd48241a9826&quality=50&smart=true&width=1200&height=675",
+      "categories": [
+        "goods",
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "c017a49def74",
       "title": "またセブンの棚空っぽになりそう！グッズは争奪戦必至！ちいかわコラボの限定商品",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01NWF2enl6UlVwMHF6N3pxLTh0a3V2ZVRjY1pna2hhMUhEVldVa0RkYW96S0lnR0JBRm9hZ0UzaTVMOVJHVmlrZ3RoM0RmLUMzR3FMMmN6Mkl5QmJmX2t3N0NoSVJMTTZjQTdlQ3dJSE5SQWdNQ0dIcW5heFbSAXxBVV95cUxNNTVhdnp5elJVcDBxejd6cS04dGt1dmVUY2NaZ2toYTFIRFZXVWtEZGFvektJZ0dCQUZvYWdFM2k1TDlSR1Zpa2d0aDNEZi1DM0dxTDJjejJJeUJiZl9rdzdDaElSTE02Y0E3ZUN3SUhOUkFnTUNHSHFuYXhW?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83aVUtRXhwSUJVTlY3UjRhdWZwQlprVTBMNTV5OEoxZEtGM05qNHJyTnR2QjJBdVdVMGRwNEVwcnR0OXhPdWxvdXYzazdCU21lTlNmSm1UN2VTWk5rOFNGV2ZGa1VMY3FzMUZEd3gwaTliLTJaa0xR0gF8QVVfeXFMTTU1YXZ6eXpSVXAwcXo3enEtOHRrdXZlVGNjWmdraGExSERWV1VrRGRhb3pLSWdHQkFGb2FnRTNpNUw5UkdWaWtndGgzRGYtQzNHcUwyY3oySXlCYmZfa3c3Q2hJUkxNNmNBN2VDd0lITlJBZ01DR0hxbmF4Vg?oc=5",
       "host": "topics.smt.docomo.ne.jp",
       "source": "ｄメニューニュース",
       "summary": "",
@@ -2579,45 +2663,24 @@
       "isNew": false
     },
     {
-      "id": "67357a0c7f0c",
-      "title": "「ちいかわ」 期間限定クリスマスデザイン2026がTalking ODMに追加！ブランケットや、うさぎのライティングアクリルスタンドなど",
-      "url": "https://news.yahoo.co.jp/articles/788512b265b43d861a637cb12342776c7ad0f5b3",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "90f2674dabaa",
+      "title": "アニメ『ちいかわ』全話を見る方法｜TVerは1週間限定、新作再開の2027年1月までに第1話から見放題で追いつくならU-NEXT【11月28日掲載】",
+      "url": "https://www.banger.jp/news/193958/",
+      "host": "banger.jp",
+      "source": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
       "summary": "",
-      "publishedAt": "2026-11-27T22:30:02.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000011-isd-000-1-view.jpg?exp=10800",
+      "publishedAt": "2026-11-27T22:48:25.000Z",
+      "image": "https://www.banger.jp/wp-content/uploads/2026/08/chiikawa_UNEXT.jpg",
       "categories": [
-        "other"
-      ],
-      "series": [
-        "usagi"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "215a6ffec098",
-      "title": "「ちいかわ」イベント“グッズ”騒動、パンサー・向井慧が言及 「台湾まで行っても買えない」すさまじい人気を説明 (オリコン)",
-      "url": "https://news.yahoo.co.jp/articles/e0b84519e75e145695e690e3743738ed1e8e9427/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-11-27T22:15:00.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26qocVbuuVJcaYDoRE-PeyzR0iwc74tBtj07bTJ4Uwa71pmp-KQ9lcy74zQoRbM25giWOM15o7dbar_UQyescq2yDAwqAzpbWEBmD8fPVREUX",
-      "categories": [
-        "goods",
-        "collab"
+        "anime",
+        "goods"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     }
   ]
 }
