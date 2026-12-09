@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:00:19.308Z",
+  "updatedAt": "2026-12-09T19:30:20.667Z",
   "site": {
     "title": "ちいかわ速報",
     "tagline": "ちいかわのグッズ・コラボ・イベント・アニメのニュースを集めています。",
@@ -27,7 +27,7 @@
     {
       "id": "event",
       "label": "ポップアップ・イベント",
-      "count": 24
+      "count": 25
     },
     {
       "id": "anime",
@@ -37,7 +37,7 @@
     {
       "id": "book",
       "label": "漫画・本",
-      "count": 2
+      "count": 1
     },
     {
       "id": "game",
@@ -54,7 +54,7 @@
     {
       "id": "hachiware",
       "label": "ハチワレ",
-      "count": 20
+      "count": 21
     },
     {
       "id": "usagi",
@@ -90,7 +90,7 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 42
+      "count": 43
     },
     {
       "name": "山陽新聞",
@@ -102,7 +102,7 @@
     },
     {
       "name": "インサイド",
-      "count": 8
+      "count": 7
     },
     {
       "name": "コラボカフェ",
@@ -193,10 +193,6 @@
       "count": 1
     },
     {
-      "name": "ウォーカープラス",
-      "count": 1
-    },
-    {
       "name": "日刊スポーツ",
       "count": 1
     },
@@ -242,6 +238,10 @@
     },
     {
       "name": "J-CAST ニュース",
+      "count": 1
+    },
+    {
+      "name": "福井新聞社",
       "count": 1
     },
     {
@@ -365,8 +365,8 @@
       ],
       "articles": [
         {
-          "title": "「ちいかわぽけっと」公式グッズ第5弾が12月19日発売 白雪姫＆サーカスモチーフの新商品が登場 (リアルサウンド)",
-          "url": "https://news.yahoo.co.jp/articles/d404f3b01a6566e191e31a3a8fffb71431bb04d5/images/000",
+          "title": "「ちいかわぽけっと」公式グッズ第5弾が12月19日発売 白雪姫＆サーカスモチーフの新商品が登場（リアルサウンド）",
+          "url": "https://news.yahoo.co.jp/articles/d404f3b01a6566e191e31a3a8fffb71431bb04d5",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-08T12:02:06.000Z",
           "isPR": false
@@ -564,10 +564,10 @@
           "isPR": false
         },
         {
-          "title": "しまむら・バースデイで「ちいかわ」グッズがオンライン販売！寝そべったポーズのクッション、リラックスピローなど新作お部屋アイテムがずらり",
-          "url": "https://www.inside-games.jp/article/2026/12/08/192269.html",
-          "source": "インサイド",
-          "publishedAt": "2026-12-08T01:00:03.000Z",
+          "title": "しまむら・バースデイで「ちいかわ」グッズがオンライン販売！寝そべったポーズのクッション、リラックスピローなど新作お部屋アイテムがずらり (インサイド)",
+          "url": "https://news.yahoo.co.jp/articles/d6dbcfd6870be4a5b523cafb16fd759651d755ab/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-08T01:36:51.000Z",
           "isPR": false
         }
       ]
@@ -749,6 +749,41 @@
       ]
     },
     {
+      "id": "e6373c257d32",
+      "title": "ちいかわ、『TikTokトレンド大賞2026』でエンタメ部門賞 授賞式にちいかわ＆ハチワレ＆うさぎ登場でTikTokerたちが大興奮",
+      "summary": "",
+      "url": "https://www.fukuishimbun.co.jp/articles/-/2763887",
+      "image": "https://fki.ismcdn.jp/mwimgs/7/3/-/img_73be3682f8f66c1eac3c5e024027529485304.jpg",
+      "leadSource": "福井新聞社",
+      "publishedAt": "2026-12-07T09:34:34.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "ハチワレ",
+        "うさぎ",
+        "授賞式"
+      ],
+      "articles": [
+        {
+          "title": "“ちいかわ”“ハチワレ”“うさぎ”がナガノ氏の代理登壇 POTY2026授賞式 (日刊スポーツ)",
+          "url": "https://news.yahoo.co.jp/articles/5ea5fbb0d7d7d324181928922c2019d426339518/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-07T06:17:40.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『ちいかわ』うさぎ、授賞式でハチワレとあわや“衝突” 北村一輝の「ゆっくりね」にぺこり（オリコン）",
+          "url": "https://news.yahoo.co.jp/articles/eb55f25ab3ec161e516889e7f6574eb8579ab81b",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-07T05:15:52.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "c9992d036878",
       "title": "【動画】ちいかわ、ハチワレ、うさぎが登場！「ちいかわ」作者・ナガノさんが「Public of The Year 2026」を受賞",
       "summary": "",
@@ -775,42 +810,15 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "b7e84a67574e",
-      "title": "「ちいかわ」のキャラクターをあしらったキッズ向けバレエシューズが登場",
-      "summary": "",
-      "url": "https://realsound.jp/book/2026/12/post-2608586.html/amp",
-      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261209-commitee-01.jpg",
-      "leadSource": "リアルサウンド",
-      "publishedAt": "2026-12-09T10:52:45.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other",
-        "event"
-      ],
-      "keywords": [
-        "バレエシューズ"
-      ],
-      "articles": [
-        {
-          "title": "ちいかわたちがバレエシューズになって新登場☆粧美堂公式オンラインストアにて販売開始！",
-          "url": "https://news.nicovideo.jp/watch/nw20103251?news_ref",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-12-08T19:51:20.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-09T18:30:32.028Z",
-    "previousCount": 145,
-    "newCount": 4
+    "previousAt": "2026-12-09T19:00:19.308Z",
+    "previousCount": 143,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-09T19:30:19.308Z",
+  "nextUpdateAt": "2026-12-09T20:00:20.667Z",
   "items": [
     {
       "id": "c60cd65e0bf1",
@@ -987,7 +995,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cf92d06f6da8",
@@ -1147,27 +1155,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "719d9a1c4f88",
-      "title": "「ちいかわベーカリー」に“うさぎのシュトーレン”登場！漫画を忠実に再現",
-      "url": "https://www.walkerplus.com/article/1303634/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-09T08:27:37.000Z",
-      "image": "https://news.walkerplus.com/article/1303634/15565056_615.jpg",
-      "categories": [
-        "book"
-      ],
-      "series": [
-        "usagi"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "39de24e38eb4",
@@ -1544,6 +1531,26 @@
       "isNew": false
     },
     {
+      "id": "a64fc51773ba",
+      "title": "中国、ちいかわ人気加速 特別展開催、グッズ店続々",
+      "url": "https://www.sanyonews.jp/article/1998470?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-09T02:19:55.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/7/2/3/5/72359284decf56bda51b7266ed453a48_1.jpg",
+      "categories": [
+        "goods",
+        "event"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "baa01d482f36",
       "title": "【ちいかわ×セブン−イレブン】無料でもらえる！（対象商品３個購入で）オリジナルA5ノートをゲット！",
       "url": "https://news.yahoo.co.jp/expert/articles/dc469d9e8531e3fc58646f59ec0d202ab99d65ab",
@@ -1573,26 +1580,6 @@
       "image": "https://www.inside-games.jp/imgs/ogp_f/1817974.jpg",
       "categories": [
         "goods"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "a64fc51773ba",
-      "title": "中国、ちいかわ人気加速 特別展開催、グッズ店続々",
-      "url": "https://www.sanyonews.jp/article/1998470?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-09T01:16:40.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/2/3/5/72359284decf56bda51b7266ed453a48_1.jpg",
-      "categories": [
-        "goods",
-        "event"
       ],
       "series": [],
       "isOfficial": false,
@@ -1700,25 +1687,6 @@
       "isNew": false
     },
     {
-      "id": "4ff5315d5240",
-      "title": "77歳・糸井重里、最新『ちいかわ』イラストにネット衝撃「こわい笑」",
-      "url": "https://www.sanyonews.jp/article/1977342?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-08T22:47:39.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/c/a/2/6/ca266b1599a4bc447d1af19f03e9e5c3_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "c21b49d22bd0",
       "title": "ハチワレはパイロット＆くりまんじゅうは整備士に 『ちいかわ×ANA』オリジナルグッズ第1弾登場",
       "url": "https://www.sanyonews.jp/article/2005014?rct",
@@ -1818,6 +1786,25 @@
       "isNew": false
     },
     {
+      "id": "53cc1e9dce93",
+      "title": "「ちいかわクリスマスマーケット」開催決定 約6メートルのツリー＆スノードームなどフォトスポット盛りだくさん",
+      "url": "https://www.sanyonews.jp/article/2001612?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-08T21:55:29.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/3/1/9/8/319811ef0e757a7bbf0e0583ae10ec80_1.jpg",
+      "categories": [
+        "event"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "d4b20970477b",
       "title": "「ちいかわ（現象）」「なんとかなれーッ」 2026年『新語・流行語大賞』候補にアニメ・漫画系で「ちいかわ」唯一ノミネート",
       "url": "https://www.sanyonews.jp/article/2016149?rct",
@@ -1896,13 +1883,13 @@
     },
     {
       "id": "d30ec3f8b796",
-      "title": "「ちいかわぽけっと」公式グッズ第5弾が12月19日発売 白雪姫＆サーカスモチーフの新商品が登場 (リアルサウンド)",
-      "url": "https://news.yahoo.co.jp/articles/d404f3b01a6566e191e31a3a8fffb71431bb04d5/images/000",
+      "title": "「ちいかわぽけっと」公式グッズ第5弾が12月19日発売 白雪姫＆サーカスモチーフの新商品が登場（リアルサウンド）",
+      "url": "https://news.yahoo.co.jp/articles/d404f3b01a6566e191e31a3a8fffb71431bb04d5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-08T12:02:06.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ46KvsSehxwxIvbyEmHUrdp7BcGfcEAr5RLiH7TgySbWVsmTS4SiOgk0ywiPb6TZM3gO-9zEZn5dlDMqxrM1mZl420uQlRbgoMoOMQH_cSRgM718oJGJqZb_7Mol6nCqATw==",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00010056-realsound-000-1-view.jpg?exp=10800",
       "categories": [
         "goods",
         "game"
@@ -2281,7 +2268,7 @@
       "source": "グルメ Watch",
       "summary": "",
       "publishedAt": "2026-12-08T05:57:50.000Z",
-      "image": "",
+      "image": "https://gourmet.watch.impress.co.jp/img/grw/list/2162/869/top.jpg",
       "categories": [
         "goods",
         "collab"
@@ -2470,6 +2457,25 @@
       "isNew": false
     },
     {
+      "id": "4590887d398d",
+      "title": "しまむら・バースデイで「ちいかわ」グッズがオンライン販売！寝そべったポーズのクッション、リラックスピローなど新作お部屋アイテムがずらり (インサイド)",
+      "url": "https://news.yahoo.co.jp/articles/d6dbcfd6870be4a5b523cafb16fd759651d755ab/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-08T01:36:51.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ41bApI_sIO_YDsDFJFGx1hp6Fx9nJVqlSuwLyCKw1KJzmxn6KM6MhUVQBqc_cmk_8Kkwr5hCKNUsABpEC_LVrl3Onh9ckXmpJcBhpMAcktws",
+      "categories": [
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "36576328ded8",
       "title": "【ちいかわ×セブン−イレブン】本日から！無料でもらえる！（対象商品２個購入で）ちいかわチャームゲット",
       "url": "https://news.yahoo.co.jp/expert/articles/5e4ec028c471a073f7c01596ee0a22328d67a3c7",
@@ -2487,25 +2493,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "4590887d398d",
-      "title": "しまむら・バースデイで「ちいかわ」グッズがオンライン販売！寝そべったポーズのクッション、リラックスピローなど新作お部屋アイテムがずらり",
-      "url": "https://www.inside-games.jp/article/2026/12/08/192269.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
-      "summary": "",
-      "publishedAt": "2026-12-08T01:00:03.000Z",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1817377.jpg",
-      "categories": [
-        "goods"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "922c0083da0f",
@@ -3033,6 +3020,28 @@
       "isNew": false
     },
     {
+      "id": "e6373c257d32",
+      "title": "ちいかわ、『TikTokトレンド大賞2026』でエンタメ部門賞 授賞式にちいかわ＆ハチワレ＆うさぎ登場でTikTokerたちが大興奮",
+      "url": "https://www.fukuishimbun.co.jp/articles/-/2763887",
+      "host": "fukuishimbun.co.jp",
+      "source": "福井新聞社",
+      "summary": "",
+      "publishedAt": "2026-12-07T09:34:34.000Z",
+      "image": "https://fki.ismcdn.jp/mwimgs/7/3/-/img_73be3682f8f66c1eac3c5e024027529485304.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "hachiware",
+        "usagi"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "4f3195f9c643",
       "title": "ちいかわボンドロ3種セットの公式抽選｜12月10日18時締切・送料と応募条件",
       "url": "https://bonbon-navi.com/info/event/chiikawa-3set-bonbon-drop-lottery-20261207/",
@@ -3523,7 +3532,7 @@
       "source": "グルメ Watch",
       "summary": "",
       "publishedAt": "2026-12-07T00:50:48.000Z",
-      "image": "",
+      "image": "https://gourmet.watch.impress.co.jp/img/grw/list/2162/345/top.jpg",
       "categories": [
         "other"
       ],
