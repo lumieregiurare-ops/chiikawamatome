@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-09T05:00:18.524Z",
+  "updatedAt": "2026-12-09T05:30:18.999Z",
   "site": {
     "title": "ちいかわ速報",
     "tagline": "ちいかわのグッズ・コラボ・イベント・アニメのニュースを集めています。",
     "url": "https://chiikawamatome.gamelab.website/",
     "contactUrl": ""
   },
-  "total": 142,
+  "total": 143,
   "todayCount": 34,
   "categories": [
     {
       "id": "goods",
       "label": "グッズ",
-      "count": 60
+      "count": 61
     },
     {
       "id": "kuji",
@@ -42,7 +42,7 @@
     {
       "id": "game",
       "label": "ゲーム・アプリ",
-      "count": 11
+      "count": 12
     },
     {
       "id": "other",
@@ -97,12 +97,12 @@
       "count": 13
     },
     {
-      "name": "インサイド",
+      "name": "ナタリー",
       "count": 11
     },
     {
-      "name": "ナタリー",
-      "count": 10
+      "name": "インサイド",
+      "count": 11
     },
     {
       "name": "オリコンニュース",
@@ -137,15 +137,15 @@
       "count": 3
     },
     {
+      "name": "Infoseek",
+      "count": 2
+    },
+    {
       "name": "いこーよニュース",
       "count": 2
     },
     {
       "name": "グルメ Watch",
-      "count": 2
-    },
-    {
-      "name": "Excite エキサイト",
       "count": 2
     },
     {
@@ -201,10 +201,6 @@
       "count": 1
     },
     {
-      "name": "Infoseek",
-      "count": 1
-    },
-    {
       "name": "にじめん",
       "count": 1
     },
@@ -218,6 +214,10 @@
     },
     {
       "name": "www.diarypoint.com",
+      "count": 1
+    },
+    {
+      "name": "Excite エキサイト",
       "count": 1
     },
     {
@@ -270,8 +270,8 @@
       "image": "https://animeanime.jp/imgs/rss/964724.jpg",
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-08T22:30:00.000Z",
-      "sourceCount": 12,
-      "articleCount": 19,
+      "sourceCount": 13,
+      "articleCount": 20,
       "categories": [
         "goods",
         "anime"
@@ -375,8 +375,8 @@
           "isPR": false
         },
         {
-          "title": "ちいかわたちがギャルに 9090コラボ第2弾で「小麦ギャル」「白ギャル」など新デザイン登場（オリコン）",
-          "url": "https://news.yahoo.co.jp/articles/d53a39b16ea3089a50f276cd41629601e391ad08",
+          "title": "ちいかわたちがギャルに 9090コラボ第2弾で「小麦ギャル」「白ギャル」など新デザイン登場 (オリコン)",
+          "url": "https://news.yahoo.co.jp/articles/d53a39b16ea3089a50f276cd41629601e391ad08/images/000",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-07T11:28:15.000Z",
           "isPR": false
@@ -433,7 +433,7 @@
         },
         {
           "title": "（写真）ちいかわパーク、期間限定グリーティング開催！ 総勢8キャラクターが入れ替わり登場",
-          "url": "https://www.crank-in.net/trend/gallery/trip/195795/2",
+          "url": "https://www.crank-in.net/trend/gallery/trip/195795/6",
           "source": "クランクイン！",
           "publishedAt": "2026-12-09T03:34:00.000Z",
           "isPR": false
@@ -692,6 +692,42 @@
       ]
     },
     {
+      "id": "37f8cee73d3e",
+      "title": "ちいかわと一緒に通園♪ 子どもでも脱ぎ履きしやすいバレエシューズ｜Infoseekニュース",
+      "summary": "",
+      "url": "https://news.infoseek.co.jp/article/oshiraku_32053/",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/oshiraku/oshiraku_32053_0-enlarge.jpg",
+      "leadSource": "Infoseek",
+      "publishedAt": "2026-12-09T04:20:46.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "categories": [
+        "other",
+        "collab"
+      ],
+      "keywords": [
+        "infoseek",
+        "ニュース",
+        "ギャル"
+      ],
+      "articles": [
+        {
+          "title": "ちいかわが「ダル着ギャル」「白ギャル」姿に！ 9090とのコラボアイテム第2弾が登場｜Infoseekニュース",
+          "url": "https://news.infoseek.co.jp/article/oshiraku_31981/",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-08T02:47:50.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「ちいかわ」×9090の第2弾コラボアイテム登場、新たに“ダル着ギャル”と“白ギャル”も（写真22枚）",
+          "url": "https://natalie.mu/comic/news/701637",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-07T10:50:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "baa01d482f36",
       "title": "【ちいかわ×セブン−イレブン】無料でもらえる！（対象商品３個購入で）オリジナルA5ノートをゲット！",
       "summary": "",
@@ -761,40 +797,15 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "7183694f4f6a",
-      "title": "「エニマイくじ ちいかわ」の新作が注目度満点！こたつで温まるジオラマフィギュア、ゾウの加湿器、あのこ振り子時計など“冬”グッズ盛りだくさん",
-      "summary": "「ちいかわ」新作エニマイくじの全ラインナップ公開！全国のセブン-イレブン、イトーヨーカドー店舗にて2026年12月12日より発売。",
-      "url": "https://www.inside-games.jp/article/2026/12/09/192344.html",
-      "image": "https://www.inside-games.jp/imgs/rss/1810533.jpg",
-      "leadSource": "インサイド",
-      "publishedAt": "2026-12-09T03:20:08.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "goods",
-        "kuji"
-      ],
-      "keywords": [],
-      "articles": [
-        {
-          "title": "【きょうから】セブン-イレブン、『ちいかわ』コラボフェア開催 “三ツ星のオムライス”など全12アイテム発売",
-          "url": "https://www.sanyonews.jp/article/2031385",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-07T19:52:02.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-09T04:30:27.123Z",
-    "previousCount": 139,
-    "newCount": 7
+    "previousAt": "2026-12-09T05:00:18.524Z",
+    "previousCount": 142,
+    "newCount": 3
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-09T05:30:18.524Z",
+  "nextUpdateAt": "2026-12-09T06:00:18.999Z",
   "items": [
     {
       "id": "97dcc67d4698",
@@ -805,6 +816,25 @@
       "summary": "",
       "publishedAt": "2026-12-09T04:45:00.000Z",
       "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "37f8cee73d3e",
+      "title": "ちいかわと一緒に通園♪ 子どもでも脱ぎ履きしやすいバレエシューズ｜Infoseekニュース",
+      "url": "https://news.infoseek.co.jp/article/oshiraku_32053/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-09T04:20:46.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/oshiraku/oshiraku_32053_0-enlarge.jpg",
       "categories": [
         "other"
       ],
@@ -925,7 +955,7 @@
     {
       "id": "7579075e71be",
       "title": "（写真）ちいかわパーク、期間限定グリーティング開催！ 総勢8キャラクターが入れ替わり登場",
-      "url": "https://www.crank-in.net/trend/gallery/trip/195795/2",
+      "url": "https://www.crank-in.net/trend/gallery/trip/195795/6",
       "host": "crank-in.net",
       "source": "クランクイン！",
       "summary": "",
@@ -939,7 +969,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e9b9179087f8",
@@ -1179,26 +1209,6 @@
       "isNew": false
     },
     {
-      "id": "12b24719c95b",
-      "title": "ANA、『ちいかわ』コラボグッズ販売の今後についてアナウンス「さすがANAだー！」「神対応ありがとうございます」「どうか転売対策も」",
-      "url": "https://www.sanyonews.jp/article/2009976?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-08T23:51:57.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/3/9/b/7/39b750a3605e1c4c9468b13c4dffbe75_1.jpg",
-      "categories": [
-        "goods",
-        "collab"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "de25c45b3a59",
       "title": "ダル着ギャル＆白ギャルアイテムも！『ちいかわ』ストリートブランド「9090」とのコラボ第2弾が登場！キュートでおしゃれなグッズやアパレルがラインナップ",
       "url": "https://hobby.dengeki.com/news/3259939/",
@@ -1217,25 +1227,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "4ff5315d5240",
-      "title": "77歳・糸井重里、最新『ちいかわ』イラストにネット衝撃「こわい笑」",
-      "url": "https://www.sanyonews.jp/article/1977342?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-08T22:47:39.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/c/a/2/6/ca266b1599a4bc447d1af19f03e9e5c3_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "c6c47dbb6696",
@@ -1409,7 +1400,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "074705905a24",
@@ -1429,6 +1420,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "979672b53251",
+      "title": "リボンでキュートにおめかししたちいかわたちの“型ぬきバウム”が登場",
+      "url": "https://www.sanyonews.jp/article/1940932?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-08T18:48:20.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/3/d/3/7/3d379c376800475d4494eb7529530efd_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "81b360e6c15f",
@@ -1467,7 +1477,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "474cd0aa70b6",
@@ -1545,25 +1555,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "190b4fac27b0",
-      "title": "左右でつま先の顔がちがう♪ 子ども用上履き「ちいかわ バレエシューズ」が粧美堂から12月8日発売",
-      "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000679986/",
-      "host": "excite.co.jp",
-      "source": "Excite エキサイト",
-      "summary": "",
-      "publishedAt": "2026-12-08T11:02:00.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "75233ec1442f",
@@ -2374,6 +2365,26 @@
       "isNew": false
     },
     {
+      "id": "12b24719c95b",
+      "title": "ANA、『ちいかわ』コラボグッズ販売の今後についてアナウンス「さすがANAだー！」「神対応ありがとうございます」「どうか転売対策も」",
+      "url": "https://www.sanyonews.jp/article/2009976?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-07T22:37:46.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/3/9/b/7/39b750a3605e1c4c9468b13c4dffbe75_1.jpg",
+      "categories": [
+        "goods",
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "72fe39f99b3f",
       "title": "「ちいかわ」初のスマホアプリ『ちいかわぽけっと』公式グッズ第5弾",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnNmMVc2RmQxc24tVXNxLWVCQzNoRHpFeDd1UzRaVjBHb1B6WEdzbWl5X2E3MGpwQVI0VFdBY0lNaTJSTUZXOEFBdXdqVlpscVNXZnRyNnRON2EyX3JjQTZYbTBxMDdTc0VEWXZlMk9uME5BVFRaNGlJSkRkVVZwMVRkdWt0ZnRIaHg2SHlXb1FmU25Rb2d30gGcAUFVX3lxTE00aDVRVTVqcDVDLUZXak10Um5BdXp0dnotQjdwY2oxTTl5Ql9McDNDeWVGUDZTQU1NbmZxUTljOWNDbnFjaExoVFBPNURjWm9RWEV0ZEthZHdGbXQtbk1BRVdmVHVkQjVvcmQ0SlhUYmxvM0t4QWJ3NE91Z3B1ZFIyaFJLak85ZFdpR0k0S1RuTzhyQUMtRnU1aURBeA?oc=5",
@@ -2610,13 +2621,13 @@
     },
     {
       "id": "53b6e4739cd9",
-      "title": "ちいかわたちがギャルに 9090コラボ第2弾で「小麦ギャル」「白ギャル」など新デザイン登場（オリコン）",
-      "url": "https://news.yahoo.co.jp/articles/d53a39b16ea3089a50f276cd41629601e391ad08",
+      "title": "ちいかわたちがギャルに 9090コラボ第2弾で「小麦ギャル」「白ギャル」など新デザイン登場 (オリコン)",
+      "url": "https://news.yahoo.co.jp/articles/d53a39b16ea3089a50f276cd41629601e391ad08/images/000",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-07T11:28:15.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000511-oric-000-1-view.jpg?exp=10800",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ40UQdcMT6vfVYqmov0nNkthqFRWqTgs1_zlXJnBQhzBBJypSzoSfdy7KYPpCp5E2GSFSg29dr8nWB67TJzQXF0Wdzw-2fB-tLnt3_GPCdm0_",
       "categories": [
         "collab"
       ],
@@ -2842,6 +2853,26 @@
       "isNew": false
     },
     {
+      "id": "b99489c9de70",
+      "title": "「ちいかわぽけっと ピクニックなフレークシール」 [画像ギャラリー 19/24]",
+      "url": "https://natalie.mu/comic/gallery/news/701528/3039043",
+      "host": "natalie.mu",
+      "source": "ナタリー",
+      "summary": "",
+      "publishedAt": "2026-12-07T09:09:11.000Z",
+      "image": "",
+      "categories": [
+        "goods",
+        "game"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "635285a7328a",
       "title": "『ちいかわぽけっと』公式グッズ第5弾が発売決定!白雪姫＆サーカスモチーフの新作が可愛すぎる＆全国5箇所でポップアップストアも開催（めざましmedia）",
       "url": "https://news.yahoo.co.jp/articles/f5ce744372ff25fa36e3ee7207595fb1897fa4db",
@@ -2960,7 +2991,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6c0211476cf0",
