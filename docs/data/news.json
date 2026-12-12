@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T20:00:19.699Z",
+  "updatedAt": "2026-12-12T20:30:17.425Z",
   "site": {
     "title": "ちいかわ速報",
     "tagline": "ちいかわのグッズ・コラボ・イベント・アニメのニュースを集めています。",
     "url": "https://chiikawamatome.gamelab.website/",
     "contactUrl": ""
   },
-  "total": 138,
+  "total": 136,
   "todayCount": 2,
   "categories": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "kuji",
       "label": "くじ・プライズ",
-      "count": 19
+      "count": 18
     },
     {
       "id": "collab",
@@ -32,7 +32,7 @@
     {
       "id": "anime",
       "label": "アニメ・映画",
-      "count": 27
+      "count": 26
     },
     {
       "id": "book",
@@ -90,11 +90,7 @@
   "sources": [
     {
       "name": "Yahoo!ニュース",
-      "count": 26
-    },
-    {
-      "name": "インサイド",
-      "count": 9
+      "count": 27
     },
     {
       "name": "ナタリー",
@@ -102,7 +98,11 @@
     },
     {
       "name": "山陽新聞",
-      "count": 8
+      "count": 7
+    },
+    {
+      "name": "インサイド",
+      "count": 7
     },
     {
       "name": "オリコンニュース",
@@ -209,6 +209,10 @@
       "count": 1
     },
     {
+      "name": "BuzzFeed",
+      "count": 1
+    },
+    {
       "name": "にじめん",
       "count": 1
     },
@@ -226,10 +230,6 @@
     },
     {
       "name": "共同通信PRワイヤー",
-      "count": 1
-    },
-    {
-      "name": "日経クロストレンド",
       "count": 1
     },
     {
@@ -342,8 +342,8 @@
       "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/a081b5601f77464e8008da5e12b56379.png",
       "leadSource": "にじめん",
       "publishedAt": "2026-12-11T10:50:00.000Z",
-      "sourceCount": 13,
-      "articleCount": 16,
+      "sourceCount": 12,
+      "articleCount": 15,
       "categories": [
         "anime"
       ],
@@ -365,13 +365,6 @@
           "url": "https://collabo-cafe.com/events/collabo/chiikawa-movie-ningyo-rotterdam-boxoffice-2026/",
           "source": "コラボカフェ",
           "publishedAt": "2026-12-11T09:22:37.000Z",
-          "isPR": false
-        },
-        {
-          "title": "映画ちいかわ 人魚の島のひみつ",
-          "url": "https://xtrend.nikkei.com/atcl/tre/hitdb/2026/00056/",
-          "source": "日経クロストレンド",
-          "publishedAt": "2026-12-11T04:28:34.000Z",
           "isPR": false
         },
         {
@@ -407,6 +400,13 @@
           "url": "https://mdpr.jp/cinema/detail/4891539",
           "source": "モデルプレス",
           "publishedAt": "2026-12-10T03:16:09.000Z",
+          "isPR": false
+        },
+        {
+          "title": "(画像5/10) 映画「ちいかわ」ロッテルダム国際映画祭に出品 ちいかわ・ハチワレ・うさぎソロカット含む新規場面カットも公開",
+          "url": "https://mdpr.jp/photo/detail/20811717",
+          "source": "モデルプレス",
+          "publishedAt": "2026-12-10T03:16:00.000Z",
           "isPR": false
         }
       ]
@@ -865,12 +865,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-12T19:30:18.892Z",
-    "previousCount": 135,
-    "newCount": 6
+    "previousAt": "2026-12-12T20:00:19.699Z",
+    "previousCount": 138,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-12T20:30:19.699Z",
+  "nextUpdateAt": "2026-12-12T21:00:17.425Z",
   "items": [
     {
       "id": "f80158741598",
@@ -970,6 +970,25 @@
       "isNew": false
     },
     {
+      "id": "503606a1d7c7",
+      "title": "南原清隆、“ちいかわ好き”芸人にちいかわグッズをプレゼント「おじさんがおじさんの為に列に並んで買いました」",
+      "url": "https://www.sanyonews.jp/article/1994331?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-12T09:00:52.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/8/5/4/d/854d9380966e62e8e28aa9c04d345ac2_1.jpg",
+      "categories": [
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "fc99fc1af368",
       "title": "画像 | ちいかわ大人気の秘密は｢あえて捨てる｣という生命哲学",
       "url": "https://president.jp/articles/photo/124110",
@@ -1026,7 +1045,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e84b8af85875",
@@ -1200,25 +1219,6 @@
       "categories": [
         "goods",
         "kuji"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "503606a1d7c7",
-      "title": "南原清隆、“ちいかわ好き”芸人にちいかわグッズをプレゼント「おじさんがおじさんの為に列に並んで買いました」",
-      "url": "https://www.sanyonews.jp/article/1994331?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-11T23:47:34.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/8/5/4/d/854d9380966e62e8e28aa9c04d345ac2_1.jpg",
-      "categories": [
-        "goods"
       ],
       "series": [],
       "isOfficial": false,
@@ -1478,6 +1478,25 @@
       "isNew": false
     },
     {
+      "id": "9643a585cb36",
+      "title": "こりゃ争奪戦になるわ。セブンで無料でもらえる「オリジナルちいかわグッズ」冬限定のデザインが可愛すぎる！《購入レビュー》",
+      "url": "https://www.buzzfeed.com/jp/buzzfeedjapanlife/seven-chiikawa-clear-file",
+      "host": "buzzfeed.com",
+      "source": "BuzzFeed",
+      "summary": "",
+      "publishedAt": "2026-12-11T12:01:02.000Z",
+      "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/04/thumb/QsY_8Q0uX.jpg?crop=704:469;169,43&resize=1250:830",
+      "categories": [
+        "goods"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "4135388015cc",
       "title": "“ちいかわ”たちがフワフワに！ 冬にピッタリな新作グッズが発売ー可愛いポーチやミニトートバッグも",
       "url": "https://www.inside-games.jp/article/2026/12/11/192534.html",
@@ -1674,14 +1693,14 @@
       "isNew": false
     },
     {
-      "id": "1a2cee0bc82d",
-      "title": "（写真）ちいかわの“ふわもこ”トートがかわいい！ ミルキーな色合いの巾着など全4アイテム本日発売",
-      "url": "https://www.crank-in.net/trend/gallery/item/195988/3",
-      "host": "crank-in.net",
-      "source": "クランクイン！",
+      "id": "6c3180feb7c9",
+      "title": "ちいかわの“ふわもこ”トートがかわいい！ ミルキーな色合いの巾着など全4アイテム本日発売（クランクイン！）",
+      "url": "https://news.yahoo.co.jp/articles/53eec9d7da33dcde9b4d4b109ee3f658a39a8e2f",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://www.crank-in.net/img/db/269124118171506_1200.jpg",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00195988-crankinn-000-10-view.jpg?exp=10800",
       "categories": [
         "other"
       ],
@@ -1693,14 +1712,14 @@
       "isNew": false
     },
     {
-      "id": "6c3180feb7c9",
-      "title": "ちいかわの“ふわもこ”トートがかわいい！ ミルキーな色合いの巾着など全4アイテム本日発売（クランクイン！）",
-      "url": "https://news.yahoo.co.jp/articles/53eec9d7da33dcde9b4d4b109ee3f658a39a8e2f",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "1a2cee0bc82d",
+      "title": "（写真）ちいかわの“ふわもこ”トートがかわいい！ ミルキーな色合いの巾着など全4アイテム本日発売",
+      "url": "https://www.crank-in.net/trend/gallery/item/195988",
+      "host": "crank-in.net",
+      "source": "クランクイン！",
       "summary": "",
       "publishedAt": "2026-12-11T09:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00195988-crankinn-000-10-view.jpg?exp=10800",
+      "image": "https://www.crank-in.net/img/db/269124118171506_1200.jpg",
       "categories": [
         "other"
       ],
@@ -1961,25 +1980,6 @@
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10175640-lasisa-000-14-view.jpg?exp=10800",
       "categories": [
         "goods"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "118bc1a39072",
-      "title": "映画ちいかわ 人魚の島のひみつ",
-      "url": "https://xtrend.nikkei.com/atcl/tre/hitdb/2026/00056/",
-      "host": "xtrend.nikkei.com",
-      "source": "日経クロストレンド",
-      "summary": "",
-      "publishedAt": "2026-12-11T04:28:34.000Z",
-      "image": "https://xtrend.nikkei.com/atcl/tre/hitdb/2026/00056/001.jpg",
-      "categories": [
-        "anime"
       ],
       "series": [],
       "isOfficial": false,
@@ -2386,25 +2386,6 @@
       "isNew": false
     },
     {
-      "id": "c4adfc29e33d",
-      "title": "「ちいかわ」ふわふわクッションがプライズに！両面にお顔をデザイン、絵柄の部分はエンボス加工で可愛い",
-      "url": "https://www.inside-games.jp/article/2026/12/11/192451.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
-      "summary": "",
-      "publishedAt": "2026-12-10T21:00:02.000Z",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1814468.jpg",
-      "categories": [
-        "kuji"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "d1d454112fa5",
       "title": "「ちいかわ」コラボ中止でくら寿司が特損4.5億円計上 売り上げ伸ばすも最終利益はほぼ半減",
       "url": "https://news.yahoo.co.jp/articles/df04779ad39b859f09d808a42376e2dc762165bc",
@@ -2422,25 +2403,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "f7c95ec32a28",
-      "title": "市川美織『ちいかわ』衝撃の鑑賞回数 全身グッズだらけの姿にネットざわつく「これは、声かけられるわ」",
-      "url": "https://www.sanyonews.jp/article/1993707?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:15:00.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/9/f/1/f/9f1f8565f7428ff3b76ab2955ef66908_1.jpg",
-      "categories": [
-        "goods"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "44318ed60ab0",
@@ -2926,7 +2888,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f4b35db9e52e",
@@ -2964,7 +2926,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2c30bd94ffc1",
@@ -3103,13 +3065,13 @@
     },
     {
       "id": "3c05d4de2e60",
-      "title": "「ちいかわ」存在感たっぷりのビーズライトがプライズに登場！おすわりする「ちいかわ」「ハチワレ」が立体化",
-      "url": "https://www.inside-games.jp/article/2026/12/10/192418.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
+      "title": "「ちいかわ」存在感たっぷりのビーズライトがプライズに登場！おすわりする「ちいかわ」「ハチワレ」が立体化 (インサイド)",
+      "url": "https://news.yahoo.co.jp/articles/c7110b79866b657defae00b3fcab2ee8da1fac69/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-10T03:50:02.000Z",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1818672.jpg",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ49h0-8NmKgeBXh2BAakYUCXLnL4aJ4gSjqpF_c-DImC3EqO8bIlWywg9wDy-5cYYmhWT_Q6TUtukwAEBRrre64l0wVOOLDfPZ_CjQ92w4Icm",
       "categories": [
         "kuji"
       ],
