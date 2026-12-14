@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-14T18:00:20.103Z",
+  "updatedAt": "2026-12-14T18:30:21.942Z",
   "site": {
     "title": "ちいかわ速報",
     "tagline": "ちいかわのグッズ・コラボ・イベント・アニメのニュースを集めています。",
     "url": "https://chiikawamatome.gamelab.website/",
     "contactUrl": ""
   },
-  "total": 115,
+  "total": 120,
   "todayCount": 4,
   "categories": [
     {
       "id": "goods",
       "label": "グッズ",
-      "count": 32
+      "count": 33
     },
     {
       "id": "kuji",
       "label": "くじ・プライズ",
-      "count": 11
+      "count": 14
     },
     {
       "id": "collab",
       "label": "コラボ・カフェ",
-      "count": 13
+      "count": 15
     },
     {
       "id": "event",
@@ -37,7 +37,7 @@
     {
       "id": "book",
       "label": "漫画・本",
-      "count": 4
+      "count": 5
     },
     {
       "id": "game",
@@ -89,27 +89,35 @@
   ],
   "sources": [
     {
-      "name": "山陽新聞",
+      "name": "Yahoo!ニュース",
       "count": 13
     },
     {
-      "name": "Yahoo!ニュース",
-      "count": 12
+      "name": "山陽新聞",
+      "count": 13
     },
     {
       "name": "オリコンニュース",
       "count": 9
     },
     {
-      "name": "インサイド",
-      "count": 5
-    },
-    {
       "name": "ファッションプレス",
       "count": 4
     },
     {
+      "name": "ライブドアニュース",
+      "count": 4
+    },
+    {
+      "name": "ニコニコニュース",
+      "count": 4
+    },
+    {
       "name": "アニメ！アニメ！",
+      "count": 4
+    },
+    {
+      "name": "インサイド",
       "count": 4
     },
     {
@@ -130,10 +138,6 @@
     },
     {
       "name": "キャラクター情報サイト",
-      "count": 3
-    },
-    {
-      "name": "ニコニコニュース",
       "count": 3
     },
     {
@@ -173,11 +177,11 @@
       "count": 2
     },
     {
-      "name": "ほんみや宮崎",
-      "count": 1
+      "name": "ふねぽ",
+      "count": 2
     },
     {
-      "name": "ライブドアニュース",
+      "name": "ほんみや宮崎",
       "count": 1
     },
     {
@@ -283,10 +287,6 @@
     {
       "name": "Infoseek",
       "count": 1
-    },
-    {
-      "name": "ふねぽ",
-      "count": 1
     }
   ],
   "topics": [
@@ -361,9 +361,9 @@
         },
         {
           "title": "12月21日(月)オープン！「ちいかわもぐもぐ本舗 鎌倉店」限定おみやげ菓子や雑貨、アパレルグッズのご紹介",
-          "url": "https://www.inside-games.jp/release/prtimes/20261214/323611.html",
-          "source": "インサイド",
-          "publishedAt": "2026-12-14T01:00:00.000Z",
+          "url": "https://news.nicovideo.jp/watch/nw20122767?news_ref",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-14T03:00:18.000Z",
           "isPR": false
         }
       ]
@@ -416,7 +416,7 @@
       "title": "『ちいかわ』興収195.4億円突破 19日から新たな特典「ヒミツにしようなんて許さライト」配布へ（オリコン）",
       "summary": "",
       "url": "https://news.yahoo.co.jp/articles/4eaadbcd403d1c89541a4800d309db1f6e194e60",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-18-view.jpg?exp=10800",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-20-view.jpg?exp=10800",
       "leadSource": "Yahoo!ニュース",
       "publishedAt": "2026-12-14T16:10:02.000Z",
       "sourceCount": 2,
@@ -665,12 +665,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T17:30:22.801Z",
-    "previousCount": 118,
-    "newCount": 2
+    "previousAt": "2026-12-14T18:00:20.103Z",
+    "previousCount": 115,
+    "newCount": 5
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T18:30:20.103Z",
+  "nextUpdateAt": "2026-12-14T19:00:21.942Z",
   "items": [
     {
       "id": "e6d0309e6dcd",
@@ -680,7 +680,7 @@
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-14T16:10:02.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-18-view.jpg?exp=10800",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-20-view.jpg?exp=10800",
       "categories": [
         "other"
       ],
@@ -746,7 +746,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "77a19bfa392d",
@@ -1338,6 +1338,26 @@
       "isNew": false
     },
     {
+      "id": "2c3ee8875cab",
+      "title": "開始当日に100万名分が終了》人気キャラ「ちいかわ」 グッズ・コラボ企画の相次ぐ早期終了にファンから戸惑いの声（女性自身",
+      "url": "https://news.yahoo.co.jp/articles/00e31930bd2c472db5aeafa964e4d59245ce8895",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-14T06:22:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000029-jisin-000-4-view.jpg?exp=10800",
+      "categories": [
+        "goods",
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "5a654cf015f4",
       "title": "CHIIKAWA INTERIOR TOTE BAG BOOK ちいかわver. | キャラクター一覧,ちいかわ",
       "url": "https://store.tkj.jp/view/item/000000022038?category_page_id",
@@ -1573,6 +1593,26 @@
       "isNew": false
     },
     {
+      "id": "554160597921",
+      "title": "12月21日(月)オープン！「ちいかわもぐもぐ本舗 鎌倉店」限定おみやげ菓子や雑貨、アパレルグッズのご紹介",
+      "url": "https://news.nicovideo.jp/watch/nw20122767?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-14T03:00:18.000Z",
+      "image": "",
+      "categories": [
+        "goods",
+        "event"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "36c4ff54ebf7",
       "title": "くら寿司、今期純利益は73％減の5億円予想。前期は「ちいかわ」コラボ中止で特損4.5億円、配当15円は維持",
       "url": "https://news.yahoo.co.jp/articles/5f38e9ef2368c937b8846f98b0b43a5f558d0340",
@@ -1673,7 +1713,7 @@
     {
       "id": "f4c53f29d2c0",
       "title": "エバーランド 「ちいかわ」とコラボイベント",
-      "url": "https://jp.yna.co.kr/view/PYH20261214028400882?section",
+      "url": "https://jp.yna.co.kr/view/PYH20261214028400882",
       "host": "jp.yna.co.kr",
       "source": "聯合ニュース",
       "summary": "",
@@ -1681,26 +1721,6 @@
       "image": "",
       "categories": [
         "collab",
-        "event"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "554160597921",
-      "title": "12月21日(月)オープン！「ちいかわもぐもぐ本舗 鎌倉店」限定おみやげ菓子や雑貨、アパレルグッズのご紹介",
-      "url": "https://www.inside-games.jp/release/prtimes/20261214/323611.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
-      "summary": "",
-      "publishedAt": "2026-12-14T01:00:00.000Z",
-      "image": "https://www.inside-games.jp/release/imgs/list/564687.jpg",
-      "categories": [
-        "goods",
         "event"
       ],
       "series": [],
@@ -1792,7 +1812,7 @@
     {
       "id": "d6bda0ba9de5",
       "title": "粧美堂からちいかわの新作雑貨が発売！ミルキーカラーのファーがかわいい全4アイテムをチェック",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CdndSOVFrQWlTcDdzb28xNFhtNWFvN0VqdlU2X0tJMHp6b2VsRjlqaGhBWW1yYnFpQy1fMllwZTRyeHdpUG5mWkt2aE83b0dwNVRMSVRHSjBaRTN0a2VKdUNzczdmQjN6T28wSEhfbVlaQUpURjZF0gF8QVVfeXFMT2d3ZVBxR2hlUktVMFE3V3E2YjItMWVEa2hMX3pwTTVnUWwyOXNpXzA3U0lGa2xUa2VpdTlScWpxb2JkQThRY3FyS19LQXc3aFZhbHNjOUVtRU1PSnZ3eVBiNGY1M3hZakpmOThXRWgtVENPQmI0dGhoWjFLZA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOEZ1RjNZMmthV0o5ZjhVUWlOZEZrME1jOFVGa3pxUE1zNXBheHhNcTRjVkNyVG5LNUZOT2RTOU1JZGxVMzhRaVVMMEIxQmhoNHBHQVZzMnZyRXMzSXNyMG5BdnktVlBDajdydDNCLWliTzJsSDZhdW01R1Y2U1kzUtIBfEFVX3lxTE9nd2VQcUdoZVJLVTBRN1dxNmIyLTFlRGtoTF96cE01Z1FsMjlzaV8wN1NJRmtsVGtlaXU5UnFqcW9iZEE4UWNxcktfS0F3N2hWYWxzYzlFbUVNT0p2d3lQYjRmNTN4WWpKZjk4V0VoLVRDT0JiNHRoaFoxS2Q?oc=5",
       "host": "topics.smt.docomo.ne.jp",
       "source": "ｄメニューニュース",
       "summary": "",
@@ -2254,6 +2274,44 @@
       "isNew": false
     },
     {
+      "id": "2a75d3c84c45",
+      "title": "糸井重里 パンチくんをちいかわの仲間に描き追悼 (2026年12月13日掲載)",
+      "url": "https://news.livedoor.com/topics/detail/33049363/",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-13T04:35:34.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/5/1/51191_760_2499351_20260903_110832_size640wh_71821899.jpg",
+      "categories": [
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "40f30d6e22ae",
+      "title": "「残りくじ全部ください！」ちいかわエニマイくじで神残りの11枚を引き当てた結果",
+      "url": "https://news.livedoor.com/article/detail/33049303/",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-13T04:00:57.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/f/a/fac56_1845_5dc5c79a_d15e6095.jpg",
+      "categories": [
+        "kuji"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "1f1dc479c3c1",
       "title": "「ちいかわ」ふわもこファーがたまらん♡ うさぎやモモンガたちのキュートな雑貨が発売！",
       "url": "https://animeanime.jp/article/2026/12/13/105589.html",
@@ -2648,6 +2706,25 @@
       "isNew": false
     },
     {
+      "id": "63594ee0874a",
+      "title": "【ちいかわ】開始前からとんでも大行列！エニマイくじで過去一の神引きなるか",
+      "url": "https://news.livedoor.com/article/detail/33044413/",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-12T07:00:21.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/0/0/007f0_1845_4086294f_52d0076f.jpg",
+      "categories": [
+        "kuji"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "f0597eb34606",
       "title": "「ちいかわパーク」グリーティングエリアでくりまんじゅう&ラッコ&シーサー&古本屋に会える グッズ&購入特典も新たに登場",
       "url": "https://www.oricon.co.jp/news/2498392/",
@@ -2687,7 +2764,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5994d5dde64f",
@@ -2887,6 +2964,26 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "57a3400e9e2f",
+      "title": "エニマイくじに「ちいかわ」登場！冬にうれしい実用的アイテムに「癒される…」「ラインナップ最高！」 | 概要 | 漫画 | 最新ニュース",
+      "url": "https://futaman.futabanet.jp/articles/-/132893",
+      "host": "futaman.futabanet.jp",
+      "source": "ふねぽ",
+      "summary": "",
+      "publishedAt": "2026-12-11T21:00:00.000Z",
+      "image": "https://futaman.ismcdn.jp/mwimgs/8/6/1200wm/img_862371ff25672001e76349224790ca76760569.jpg",
+      "categories": [
+        "kuji",
+        "book"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "3e16445efad0",
