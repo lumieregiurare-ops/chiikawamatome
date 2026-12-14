@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-14T16:00:21.873Z",
+  "updatedAt": "2026-12-14T16:30:20.953Z",
   "site": {
     "title": "ちいかわ速報",
     "tagline": "ちいかわのグッズ・コラボ・イベント・アニメのニュースを集めています。",
     "url": "https://chiikawamatome.gamelab.website/",
     "contactUrl": ""
   },
-  "total": 114,
+  "total": 115,
   "todayCount": 2,
   "categories": [
     {
       "id": "goods",
       "label": "グッズ",
-      "count": 31
+      "count": 30
     },
     {
       "id": "kuji",
       "label": "くじ・プライズ",
-      "count": 11
+      "count": 13
     },
     {
       "id": "collab",
@@ -32,7 +32,7 @@
     {
       "id": "anime",
       "label": "アニメ・映画",
-      "count": 21
+      "count": 20
     },
     {
       "id": "book",
@@ -47,24 +47,24 @@
     {
       "id": "other",
       "label": "そのほか",
-      "count": 36
+      "count": 37
     }
   ],
   "series": [
     {
       "id": "hachiware",
       "label": "ハチワレ",
-      "count": 9
+      "count": 10
     },
     {
       "id": "usagi",
       "label": "うさぎ",
-      "count": 10
+      "count": 12
     },
     {
       "id": "momonga",
       "label": "モモンガ",
-      "count": 3
+      "count": 4
     },
     {
       "id": "kurimanju",
@@ -89,20 +89,32 @@
   ],
   "sources": [
     {
-      "name": "山陽新聞",
-      "count": 13
-    },
-    {
       "name": "Yahoo!ニュース",
       "count": 12
     },
     {
       "name": "オリコンニュース",
+      "count": 10
+    },
+    {
+      "name": "山陽新聞",
       "count": 9
+    },
+    {
+      "name": "ｄメニューニュース",
+      "count": 5
     },
     {
       "name": "インサイド",
       "count": 5
+    },
+    {
+      "name": "ファッションプレス",
+      "count": 4
+    },
+    {
+      "name": "ライブドアニュース",
+      "count": 4
     },
     {
       "name": "アニメ！アニメ！",
@@ -113,15 +125,7 @@
       "count": 4
     },
     {
-      "name": "ｄメニューニュース",
-      "count": 4
-    },
-    {
       "name": "電撃オンライン",
-      "count": 3
-    },
-    {
-      "name": "ファッションプレス",
       "count": 3
     },
     {
@@ -135,10 +139,6 @@
     {
       "name": "宝島社",
       "count": 3
-    },
-    {
-      "name": "ライブドアニュース",
-      "count": 2
     },
     {
       "name": "コラボカフェ",
@@ -217,6 +217,10 @@
       "count": 1
     },
     {
+      "name": "にいがた経済新聞",
+      "count": 1
+    },
+    {
       "name": "coki",
       "count": 1
     },
@@ -274,10 +278,6 @@
     },
     {
       "name": "東洋経済オンライン",
-      "count": 1
-    },
-    {
-      "name": "PASH! PLUS",
       "count": 1
     },
     {
@@ -369,15 +369,15 @@
       ]
     },
     {
-      "id": "1fcddb2af7fc",
-      "title": "写真23/24｜「ちいかわ」パステルカラーのふわふわファーポーチ、ちいかわ・ハチワレ・うさぎ・モモンガの4種",
+      "id": "77a19bfa392d",
+      "title": "写真9/24｜「ちいかわ」パステルカラーのふわふわファーポーチ、ちいかわ・ハチワレ・うさぎ・モモンガの4種",
       "summary": "",
-      "url": "https://www.fashion-press.net/news/gallery/154669/2616128",
-      "image": "https://www.fashion-press.net/img/news/154669/CNA.jpg?1797243050",
+      "url": "https://www.fashion-press.net/news/gallery/154669/2616116",
+      "image": "https://www.fashion-press.net/img/news/154669/CrY.jpg?1797238895",
       "leadSource": "ファッションプレス",
-      "publishedAt": "2026-12-14T13:39:48.000Z",
+      "publishedAt": "2026-12-14T13:42:10.000Z",
       "sourceCount": 2,
-      "articleCount": 3,
+      "articleCount": 4,
       "categories": [
         "goods",
         "other"
@@ -388,6 +388,13 @@
         "モモンガ"
       ],
       "articles": [
+        {
+          "title": "写真23/24｜「ちいかわ」パステルカラーのふわふわファーポーチ、ちいかわ・ハチワレ・うさぎ・モモンガの4種",
+          "url": "https://www.fashion-press.net/news/gallery/154669/2616128",
+          "source": "ファッションプレス",
+          "publishedAt": "2026-12-14T13:39:48.000Z",
+          "isPR": false
+        },
         {
           "title": "「ちいかわ」パステルカラーのふわふわファーポーチ、ちいかわ・ハチワレ・うさぎ・モモンガの4種",
           "url": "https://www.fashion-press.net/news/154669",
@@ -521,7 +528,7 @@
       "title": "『ちいかわ』興収195.4億円突破 19日から新たな特典「ヒミツにしようなんて許さライト」配布へ（オリコン）",
       "summary": "",
       "url": "https://news.yahoo.co.jp/articles/4eaadbcd403d1c89541a4800d309db1f6e194e60",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-15-view.jpg?exp=10800",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-17-view.jpg?exp=10800",
       "leadSource": "Yahoo!ニュース",
       "publishedAt": "2026-12-14T07:06:13.000Z",
       "sourceCount": 2,
@@ -570,6 +577,34 @@
           "source": "PR TIMES",
           "publishedAt": "2026-12-14T07:00:02.000Z",
           "isPR": true
+        }
+      ]
+    },
+    {
+      "id": "e571f9d32058",
+      "title": "『ちいかわ』ファンが絶賛！好感度タレントのうさぎ声マネに「そっくり過ぎて」「ずっと聞いてたい」 (ハフポスト日本版)",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/36f7211d79c3777fb8f520fa821bcc5b743c25c9/images/000",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ46JlLgF1jjKz7oa8z6RbC--XMaSBmmOn0v3GNlR2duotxnp86IpSTTN7z3_sxSBQ9mkU10CTf0YBkGPS7bEjDzOpD0tQavG9nPmuHTTA4i4OHL85qIz_Ndz4CrTyhku5Ug==",
+      "leadSource": "Yahoo!ニュース",
+      "publishedAt": "2026-12-14T03:40:19.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "うさぎ",
+        "ファン",
+        "絶賛"
+      ],
+      "articles": [
+        {
+          "title": "『ちいかわ』ファンが絶賛！佐藤栞里のうさぎ声マネに「そっくり過ぎて」「ずっと聞いてたい」",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3FCZnZ3MjZMZ2wxeWk0MG4yQmtZSWkwaUZvdnFCN0o5dzlZVWFoQXVLUEsyVmFqUkN1eF9iR0tjNlh4MnlQU1d0R1BJUi1FNXVyZUItc3liQjZBLTVkWllRV21aMjJqeEpSeUl0QlBOd1A4bXY4dGRKcGpEZGxOUTRqOERJUkJvbUd3Tmc4LUFvZ3ZiZTVtVUtlNVJIZUItNFRpcXdEb3HSAagBQVVfeXFMTnNxQmZ2dzI2TGdsMXlpNDBuMkJrWUlpMGlGb3ZxQjdKOXc5WVVhaEF1S1BLMlZhalJDdXhfYkdLYzZYeDJ5UFNXdEdQSVItRTV1cmVCLXN5YkI2QS01ZFpZUVdtWjIyanhKUnlJdEJQTndQOG12OHRkSnBqRGRsTlE0ajhESVJCb21Hd05nOC1Bb2d2YmU1bVVLZTVSSGVCLTRUaXF3RG9x?oc=5",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-12-14T03:33:00.000Z",
+          "isPR": false
         }
       ]
     },
@@ -627,42 +662,15 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "f4c53f29d2c0",
-      "title": "エバーランド 「ちいかわ」とコラボイベント",
-      "summary": "",
-      "url": "https://jp.yna.co.kr/view/PYH20261214028400882?section",
-      "image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121402840088200_P4.jpg",
-      "leadSource": "聯合ニュース",
-      "publishedAt": "2026-12-14T01:06:54.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "collab",
-        "event"
-      ],
-      "keywords": [
-        "エバーランド"
-      ],
-      "articles": [
-        {
-          "title": "韓国エバーランド×ちいかわが12月19日スタート！グッズの値段、フォトタイムと冬の園内スポット - K-TREND TIMES",
-          "url": "https://www.k-trendtimes.com/articles/261212-qtka",
-          "source": "K-TREND TIMES",
-          "publishedAt": "2026-12-12T13:53:01.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T15:30:20.307Z",
+    "previousAt": "2026-12-14T16:00:21.873Z",
     "previousCount": 114,
-    "newCount": 4
+    "newCount": 6
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T16:30:21.873Z",
+  "nextUpdateAt": "2026-12-14T17:00:20.953Z",
   "items": [
     {
       "id": "8a0fa5f3caa6",
@@ -681,7 +689,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7f3745b86909",
@@ -701,6 +709,29 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "77a19bfa392d",
+      "title": "写真9/24｜「ちいかわ」パステルカラーのふわふわファーポーチ、ちいかわ・ハチワレ・うさぎ・モモンガの4種",
+      "url": "https://www.fashion-press.net/news/gallery/154669/2616116",
+      "host": "fashion-press.net",
+      "source": "ファッションプレス",
+      "summary": "",
+      "publishedAt": "2026-12-14T13:42:10.000Z",
+      "image": "https://www.fashion-press.net/img/news/154669/CrY.jpg?1797238895",
+      "categories": [
+        "goods"
+      ],
+      "series": [
+        "hachiware",
+        "usagi",
+        "momonga"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "1fcddb2af7fc",
@@ -1238,7 +1269,7 @@
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-14T07:06:13.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-15-view.jpg?exp=10800",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000492-oric-000-17-view.jpg?exp=10800",
       "categories": [
         "other"
       ],
@@ -1463,6 +1494,27 @@
       "isNew": false
     },
     {
+      "id": "01b0fc7ce198",
+      "title": "『ちいかわ』ファンが絶賛！佐藤栞里のうさぎ声マネに「そっくり過ぎて」「ずっと聞いてたい」",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3FCZnZ3MjZMZ2wxeWk0MG4yQmtZSWkwaUZvdnFCN0o5dzlZVWFoQXVLUEsyVmFqUkN1eF9iR0tjNlh4MnlQU1d0R1BJUi1FNXVyZUItc3liQjZBLTVkWllRV21aMjJqeEpSeUl0QlBOd1A4bXY4dGRKcGpEZGxOUTRqOERJUkJvbUd3Tmc4LUFvZ3ZiZTVtVUtlNVJIZUItNFRpcXdEb3HSAagBQVVfeXFMTnNxQmZ2dzI2TGdsMXlpNDBuMkJrWUlpMGlGb3ZxQjdKOXc5WVVhaEF1S1BLMlZhalJDdXhfYkdLYzZYeDJ5UFNXdEdQSVItRTV1cmVCLXN5YkI2QS01ZFpZUVdtWjIyanhKUnlJdEJQTndQOG12OHRkSnBqRGRsTlE0ajhESVJCb21Hd05nOC1Bb2d2YmU1bVVLZTVSSGVCLTRUaXF3RG9x?oc=5",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-14T03:33:00.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "usagi"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "758bfdbcc9e6",
       "title": "しまむらパークで「ちいかわ」グッズが受注販売！寝そべったポーズのクッション、疲れを癒すリラックスピローも",
       "url": "https://www.inside-games.jp/article/2026/12/14/192639.html",
@@ -1542,6 +1594,25 @@
       "isNew": false
     },
     {
+      "id": "a1b33da04860",
+      "title": "ちいかわ・アンパンマン・サンリオのひなあられ 栗山米菓が12月14日発売",
+      "url": "https://www.niikei.jp/2087295/",
+      "host": "niikei.jp",
+      "source": "にいがた経済新聞",
+      "summary": "",
+      "publishedAt": "2026-12-14T02:32:24.000Z",
+      "image": "https://www.niikei.jp/wp-content/uploads/2026/12/niikei_261214_26_01.jpg",
+      "categories": [
+        "collab"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "217bb485cd1a",
       "title": "韓国ちいかわショップ龍山店で韓服マスコット再販！12月18日入荷、NAVER予約は12月14日15時から - K-TREND TIMES",
       "url": "https://www.k-trendtimes.com/articles/12-18-naver-12-14-15-261214-pzg1",
@@ -1578,7 +1649,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b2eed7e4b605",
@@ -1681,25 +1752,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "60056abb1d06",
-      "title": "しまむら、『ちいかわ』コラボあすから発売 Xで呼びかけ「休業の店舗」注意喚起も",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05Rl9vSUFCZHFQZ0FNcmtiSDhWbzNCYWw3T09qbmZkSk5DMlNGSmhwNWhmM2ltSkVHOFl3MGlhY2gzWWdnM294OWpwVFR2QlB6RTV0X1U0RDQ1VU04WHZmdFJycThHMml6cHlFQjVnWWxfbzlabzZMNg?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-14T00:36:15.000Z",
-      "image": "",
-      "categories": [
-        "collab"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "497fc2ae7c3f",
@@ -1868,44 +1920,6 @@
       "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1637570_1.jpg",
       "categories": [
         "event"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3a319641ba03",
-      "title": "千秋、「ちいかわ」ハマるもグッズ収集の苦戦ぶりを明かす「全然集まりません」 穴場スポット＆私物アイテムを紹介",
-      "url": "https://www.sanyonews.jp/article/1996985?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-13T16:51:25.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/b/a/a/5/baa52f1712008e82898c525cc1220ef6_1.jpg",
-      "categories": [
-        "goods"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "503606a1d7c7",
-      "title": "南原清隆、“ちいかわ好き”芸人にちいかわグッズをプレゼント「おじさんがおじさんの為に列に並んで買いました」",
-      "url": "https://www.sanyonews.jp/article/1994331?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-13T15:35:44.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/8/5/4/d/854d9380966e62e8e28aa9c04d345ac2_1.jpg",
-      "categories": [
-        "goods"
       ],
       "series": [],
       "isOfficial": false,
@@ -2127,7 +2141,7 @@
     {
       "id": "80228088f236",
       "title": "｢ハチワレはまだまだ分からないこと多い｣…沼津市・あわしまマリンパークで公開解剖 貴重なサメの秘密に迫る",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4td0l3cXJIejVBWEpqcUFTVkhnRTh2OVVPZElzNEN1Y19VbkN0bTdiNk44OVc1VnNDYWJoazRkYWJ4akluOGxZcjdvNUNIZw?oc=5",
+      "url": "https://news.at-s.com/article/2119363",
       "host": "news.at-s.com",
       "source": "静岡新聞DIGITAL",
       "summary": "",
@@ -2141,7 +2155,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2221,6 +2235,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "40f30d6e22ae",
+      "title": "「残りくじ全部ください！」ちいかわエニマイくじで神残りの11枚を引き当てた結果",
+      "url": "https://news.livedoor.com/article/detail/33049303/",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-13T04:00:57.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/f/a/fac56_1845_5dc5c79a_d15e6095.jpg",
+      "categories": [
+        "kuji"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "1f1dc479c3c1",
@@ -2382,25 +2415,6 @@
       "isNew": false
     },
     {
-      "id": "979672b53251",
-      "title": "リボンでキュートにおめかししたちいかわたちの“型ぬきバウム”が登場",
-      "url": "https://www.sanyonews.jp/article/1940932?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-12T21:11:39.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/3/d/3/7/3d379c376800475d4494eb7529530efd_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "806a9987376c",
       "title": "ヤフオク、くら寿司ちいかわコラボ巡り「必要な対応を進めています」関連商品の出品状況を確認 オークションサイト＆フリマアプリ対応追われる",
       "url": "https://www.sanyonews.jp/article/1985696?kw",
@@ -2520,6 +2534,25 @@
       "isNew": false
     },
     {
+      "id": "e84b8af85875",
+      "title": "ドランクドラゴン塚地、『ちいかわ』キャラとの“そっくり説” 自ら検証し大反響「似すぎてます」「両方とも安心感がすごい」",
+      "url": "https://www.oricon.co.jp/news/2499227/photo/13/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-12T15:27:38.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2b5914603edc",
       "title": "『ちいかわ』人気エピソードに登場のグッズがついに商品化「絶対コラボすると思った～！」「逆に今までなかったんだッ!!」",
       "url": "https://www.sanyonews.jp/article/1994867?rct",
@@ -2617,6 +2650,25 @@
       "isNew": false
     },
     {
+      "id": "63594ee0874a",
+      "title": "【ちいかわ】開始前からとんでも大行列！エニマイくじで過去一の神引きなるか",
+      "url": "https://news.livedoor.com/article/detail/33044413/",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-12T07:00:21.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/0/0/007f0_1845_4086294f_52d0076f.jpg",
+      "categories": [
+        "kuji"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "f0597eb34606",
       "title": "「ちいかわパーク」グリーティングエリアでくりまんじゅう&ラッコ&シーサー&古本屋に会える グッズ&購入特典も新たに登場",
       "url": "https://www.oricon.co.jp/news/2498392/",
@@ -2638,25 +2690,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "1b2a89b9cfb0",
-      "title": "【ちいかわ】グレーの子(CV:青山吉能)のかわいいパジャマ姿にも注目！ アニメ『ちいかわ』第128話「おそろい」が見逃し配信中",
-      "url": "https://www.pashplus.jp/anime/506940/",
-      "host": "pashplus.jp",
-      "source": "PASH! PLUS",
-      "summary": "",
-      "publishedAt": "2026-12-12T03:51:34.000Z",
-      "image": "https://www.pashplus.jp/wp-content/uploads/0916e4c9e5d75fa5e954fc2f1f512939.jpg",
-      "categories": [
-        "anime"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "5994d5dde64f",
